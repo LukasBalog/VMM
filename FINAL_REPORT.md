@@ -331,7 +331,15 @@ K tomu tri veci, ktoré sme **vedome nespravili**: nedopĺňali sme chýbajúce
 - Do verzie patria všetky zdrojáky, dokumenty, prezentácie (PPTX aj PDF),
   tabuľky a grafy. Vyrenderované snímky (`**/_render/`), kontrolné
   contact-sheety (`contact_*.png`) a logá (`*.log`) zámerne v repozitári nie sú.
-- Žiadny do verzie zaradený súbor nemá viac ako 4 MB (pôvodný CSV má 84 kB).
+- Žiadny do verzie zaradený súbor nemá viac ako 4 MB (pôvodný CSV má 84 kB);
+  dohromady 172 verzionovaných súborov, ~20 MB, lineárna história
+  tematických commitov (analytická linka, opravy validácie, jej report).
+- `data/original/*` sú v `.gitattributes` označené ako `binary`, pretože
+  originál má riadky ukončené CRLF. Bez toho by git normalizoval koncovky
+  a po clone by sa SHA-256 originálu nezhodoval – kontrola „originál
+  nedotknutý“ by zlyhala na každom inom počítači. Overené naklonovaním
+  repozitára: hash clone = hash na disku = hash v `audit.json`
+  (`c99cf4d2598094a4…`).
 
 ---
 

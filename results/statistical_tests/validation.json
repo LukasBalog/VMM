@@ -18,9 +18,11 @@
   "stav_git"
  ],
  "kontrol": 15,
- "ok": 15,
+ "ok": 14,
  "fail": [],
- "warn": [],
+ "warn": [
+  "stav_git"
+ ],
  "vysledky": [
   {
    "kontrola": "original_subor",
@@ -178,10 +180,10 @@
    "kontrola": "dokumenty",
    "otazka": "Sú dokumenty kompletné, bez placeholderov a bez zlomených znakov?",
    "status": "OK",
-   "detail": "10 dokumentov, 145,402 znakov, žiadne placeholdery ani znaky mimo slovenčiny",
+   "detail": "10 dokumentov, 145,849 znakov, žiadne placeholdery ani znaky mimo slovenčiny",
    "dokumenty": {
     "README.md": 12509,
-    "FINAL_REPORT.md": 19872,
+    "FINAL_REPORT.md": 20319,
     "notebooks/README.md": 1936,
     "reports/LIMITATIONS.md": 21307,
     "reports/MARKETING_ANALYSIS.md": 14384,
@@ -235,13 +237,15 @@
   {
    "kontrola": "stav_git",
    "otazka": "Je repozitár inicializovaný, synchronizovaný a súkromný?",
-   "status": "OK",
-   "detail": "vetva main, 2 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 0",
+   "status": "WARN",
+   "detail": "vetva main, 3 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 1",
    "vetva": "main",
    "vzdialenost": "https://github.com/LukasBalog/VMM.git",
-   "commity": 2,
+   "commity": 3,
    "viditeľnosť": "PRIVATE",
-   "nečisto": []
+   "nečisto": [
+    "M FINAL_REPORT.md"
+   ]
   }
  ]
 }
