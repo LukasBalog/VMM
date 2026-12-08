@@ -18,11 +18,9 @@
   "stav_git"
  ],
  "kontrol": 15,
- "ok": 14,
+ "ok": 15,
  "fail": [],
- "warn": [
-  "stav_git"
- ],
+ "warn": [],
  "vysledky": [
   {
    "kontrola": "original_subor",
@@ -237,15 +235,13 @@
   {
    "kontrola": "stav_git",
    "otazka": "Je repozitár inicializovaný, synchronizovaný a súkromný?",
-   "status": "WARN",
-   "detail": "vetva main, 3 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 1",
+   "status": "OK",
+   "detail": "vetva main, 4 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 0",
    "vetva": "main",
    "vzdialenost": "https://github.com/LukasBalog/VMM.git",
-   "commity": 3,
+   "commity": 4,
    "viditeľnosť": "PRIVATE",
-   "nečisto": [
-    "M FINAL_REPORT.md"
-   ]
+   "nečisto": []
   }
  ]
 }
