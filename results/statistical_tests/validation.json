@@ -52,30 +52,9 @@
    "kontrola": "velkost_suborov",
    "otazka": "Nebránia repozitáru veľké alebo odpadové súbory?",
    "status": "OK",
-   "detail": "najväčší súbor v projekte 3.44 MB (hranica pre push je 4 MB na súbory, ktoré idú do verzie); originál CSV {vz.DATA_ORIGINAL.stat().st_size/1e6:.2f} MB sa do repozitára nedostane, lebo ho uchováva upstream zdroj; dočasné kontrolné súbory na disku (sú v .gitignore, zmazať pred odovzdaním): 20",
+   "detail": "najväčší súbor v projekte 3,44 MB (hranica pre push je 4 MB na súbory, ktoré idú do verzie); originál CSV má 0,08 MB a v repozitári ostáva zámerne – je to hashovaný vstup, bez neho sa analýza nedá zopakovať",
    "veľké": [],
-   "odpad": [
-    "contact_c.png",
-    "contact_c1.png",
-    "contact_c2.png",
-    "contact_ca.png",
-    "contact_cb.png",
-    "contact_fix.png",
-    "contact_g.png",
-    "contact_m.png",
-    "contact_p1.png",
-    "contact_p2.png",
-    "contact_p3.png",
-    "contact_p4.png",
-    "contact_w.png",
-    "out_runall.log",
-    "out_runall2.log",
-    "out_runall3.log",
-    "out_s04_final.log",
-    "out_s04_legend.log",
-    "out_s04_rerun.log",
-    "out_s04_text.log"
-   ],
+   "odpad": [],
    "chýbajúce_vzory": []
   },
   {
@@ -124,16 +103,16 @@
    "kontrola": "provenience_faktov",
    "otazka": "Pochádza každé číslo registrované v prezentácii z výsledkov?",
    "status": "OK",
-   "detail": "135 faktov v presentation_facts.json – všetky sa vyskytujú v JSON výsledkoch alebo v tabuľkách pri rovnakom zaokrúhlení",
-   "počet": 135,
+   "detail": "138 faktov v presentation_facts.json – všetky sa vyskytujú v JSON výsledkoch alebo v tabuľkách pri rovnakom zaokrúhlení",
+   "počet": 138,
    "nesedí": {}
   },
   {
    "kontrola": "cisla_formalna_pptx",
    "otazka": "Je každé štatistické číslo na snímkach podložené výsledkom?",
    "status": "OK",
-   "detail": "102 číselných tokenov na 24 snímkach, všetky nájdené vo výsledkoch (po výnimkách: roky, metodické konštanty, počty ≤ 40)",
-   "tokeny": 102,
+   "detail": "103 číselných tokenov na 24 snímkach, všetky nájdené vo výsledkoch (po výnimkách: roky, metodické konštanty, počty ≤ 40)",
+   "tokeny": 103,
    "nesedí": []
   },
   {
@@ -201,17 +180,17 @@
    "kontrola": "dokumenty",
    "otazka": "Sú dokumenty kompletné, bez placeholderov a bez zlomených znakov?",
    "status": "OK",
-   "detail": "10 dokumentov, 144,973 znakov, žiadne placeholdery ani znaky mimo slovenčiny",
+   "detail": "10 dokumentov, 145,402 znakov, žiadne placeholdery ani znaky mimo slovenčiny",
    "dokumenty": {
     "README.md": 12509,
-    "FINAL_REPORT.md": 19613,
+    "FINAL_REPORT.md": 19872,
     "notebooks/README.md": 1936,
     "reports/LIMITATIONS.md": 21307,
     "reports/MARKETING_ANALYSIS.md": 14384,
     "reports/PROJECT_AUDIT.md": 6968,
     "reports/STATISTICAL_REPORT.md": 39095,
     "reports/WINE_STYLE_INTERPRETATION.md": 10266,
-    "presentations/formal/DEFENSE_SCRIPT.md": 9985,
+    "presentations/formal/DEFENSE_SCRIPT.md": 10155,
     "presentations/interactive/ACTIVITY_INSTRUCTIONS.md": 8910
    },
    "problémy": []
@@ -235,7 +214,7 @@
    "kontrola": "readme_reprodukcia",
    "otazka": "Dá sa projekt reprodukovať podľa README?",
    "status": "OK",
-   "detail": "README (16,717 znakov) menuje všetkých 13 skriptov, run_all.py volá fázy v poradí, requirements.txt pokrýva všetky knižnice",
+   "detail": "README (16,717 znakov) menuje všetkých 13 Python skriptov, run_all.py volá fázy v poradí, requirements.txt pokrýva všetky knižnice",
    "skripty": [
     "build_presentation_formal.py",
     "contact_sheet.py",
@@ -259,7 +238,15 @@
    "kontrola": "stav_git",
    "otazka": "Je repozitár inicializovaný, synchronizovaný a súkromný?",
    "status": "WARN",
-   "detail": "zatial nie je `git init` – zakladá sa po tejto validácii"
+   "detail": "vetva main, 1 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 2",
+   "vetva": "main",
+   "vzdialenost": "https://github.com/LukasBalog/VMM.git",
+   "commity": 1,
+   "viditeľnosť": "PRIVATE",
+   "nečisto": [
+    "M FINAL_REPORT.md",
+    " M src/s07_validation.py"
+   ]
   }
  ]
 }

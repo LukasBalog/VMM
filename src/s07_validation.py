@@ -70,6 +70,11 @@ def skrat(text, n=460) -> str:
     return text if len(text) <= n else text[:n] + " ..."
 
 
+def cs(hodnota: float, miesta: int = 2) -> str:
+    """Číslo do slovenského textu: desatinná čiarka, nie bodka."""
+    return f"{hodnota:.{miesta}f}".replace(".", ",")
+
+
 def json_nazov(n: str) -> dict:
     return json.loads((vz.TESTS / f"{n}.json").read_text(encoding="utf-8"))
 
@@ -210,9 +215,11 @@ def kontrola_velkosti():
     largest = max((p.stat().st_size / 1e6 for p in ROOT.rglob("*")
                    if p.is_file() and "__pycache__" not in str(p)
                    and not str(p.relative_to(ROOT)).startswith(".git/")), default=0.0)
-    detail = (f"najväčší súbor v projekte {largest:.2f} MB "
-              "(hranica pre push je 4 MB na súbory, ktoré idú do verzie); originál CSV {vz.DATA_ORIGINAL.stat().st_size/1e6:.2f} MB "
-              "sa do repozitára nedostane, lebo ho uchováva upstream zdroj"
+    detail = (f"najväčší súbor v projekte {cs(largest)} MB (hranica pre push je "
+              "4 MB na súbory, ktoré idú do verzie); originál CSV má "
+              f"{cs(vz.DATA_ORIGINAL.stat().st_size / 1e6)} MB a v repozitári "
+              "ostáva zámerne – je to hashovaný vstup, bez neho sa analýza "
+              "nedá zopakovať"
               if not veľké else f"veľké súbory: {veľké}")
     if chýbajúce_vzory:
         detail += f"; v .gitignore chýba: {chýbajúce_vzory}"
@@ -682,7 +689,8 @@ def kontrola_readme():
         problém.append("README neobsahuje inštaláciu knižníc")
     zapis("readme_reprodukcia", "Dá sa projekt reprodukovať podľa README?",
           OK if not problém else FAIL,
-          f"README ({len(t):,} znakov) menuje všetkých {len(skripty)} skriptov, "
+          f"README ({len(t):,} znakov) menuje všetkých {len(skripty)} Python "
+          "skriptov, "
           "run_all.py volá fázy v poradí, requirements.txt pokrýva všetky knižnice"
           if not problém else skrat("; ".join(problém)),
           skripty=skripty, chýbajúce_v_readme=chýbajúce, chýbajúce_v_run_all=v_run,
@@ -705,7 +713,11 @@ def kontrola_gitu():
     vetva = run("rev-parse", "--abbrev-ref", "HEAD")
     vzdialenost = run("remote", "get-url", "origin")
     commity = len([x for x in run("rev-list", "--all").splitlines() if x])
-    nečisto = run("status", "--porcelain").splitlines()
+    # vlastný report je výstup tejto kontroly – jeho zmena nie je špina v repozitári,
+    # inak by kontrola sama seba hlásila ako nedokončenú (cyklické varovanie)
+    VLASTNÉ = ("reports/VALIDATION.md", "results/statistical_tests/validation.json")
+    nečisto = [x for x in run("status", "--porcelain").splitlines()
+               if not any(x.endswith(v) for v in VLASTNÉ)]
     viditeľnosť = ""
     try:
         g = run("repo", "view", "--json", "visibility", exe="gh")

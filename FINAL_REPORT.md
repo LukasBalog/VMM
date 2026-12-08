@@ -385,9 +385,11 @@ a `cluster_labels.npy` sú preto v repozitári (uľahčujú kontrolu, nie sú
 nutné – znova ich vygeneruje `s02`, resp. `s05`).
 
 **Stav validácie pri odovzdaní** (generované skriptom, nie prepísané ručne):
-`reports/VALIDATION.md` – výsledok je 15/15 kontrol bez zlyhania, jediné
-varovanie sa týka viditeľnosti repozitára, ktorú skript nevie overiť bez
-prístupu k API a ktorú overuje človek (`gh repo view --json visibility`).
+`reports/VALIDATION.md` – **15/15 kontrol OK**, žiadne zlyhanie ani varovanie.
+Posledná kontrola (`stav_git`) číta viditeľnosť repozitára priamo z GitHub API
+práve pre tento prípad: namerala `PRIVATE`; keby bol repozitár niekedy
+zverejnený, kontrola spadne na varovanie (skript viditeľnosť nikdy nemení, len
+ju meria). Overenie zostáva aj na človeku: `gh repo view --json visibility`.
 
 ---
 
@@ -397,7 +399,7 @@ prístupu k API a ktorú overuje človek (`gh repo view --json visibility`).
 |---|---|
 | `data/original/` | originál CSV (nedotknutý) + `DATA_SOURCE.md` (pôvod, licenčné poznámky, hash) |
 | `data/processed/` | 9 intermediárnych súborov (sentinel-clean, complete-case, dedup, MICE stack, analytická matica, labely zhlukov) |
-| `src/` | 14 skriptov: `wine_config.py`, `wine_viz.py`, `s01_audit.py` … `s07_validation.py`, `run_all.py`, `build_presentation_formal.py`, `contact_sheet.py`, `palette_check.py`, `export_formal_pdf.ps1` |
+| `src/` | 14 súborov (13 Python skriptov + 1 PowerShell): `wine_config.py`, `wine_viz.py`, `s01_audit.py` … `s07_validation.py`, `run_all.py`, `build_presentation_formal.py`, `contact_sheet.py`, `palette_check.py`, `export_formal_pdf.ps1` |
 | `results/tables/` | 45 CSV vrátane `figure_manifest.csv` |
 | `results/figures/` | 33 grafov (PNG + PDF) |
 | `results/statistical_tests/` | 7 JSON súborov s výsledkami (audit, preprocess, quality_groups, marketing, clustering, wine_style, validation) |
