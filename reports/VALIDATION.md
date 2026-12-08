@@ -18,7 +18,7 @@ Generuje ju `src/s07_validation.py`; po akejkoľvek zmene ju stačí spustiť zn
 | 12 | `dokumenty` | Sú dokumenty kompletné, bez placeholderov a bez zlomených znakov? | **OK** | 10 dokumentov, 145,402 znakov, žiadne placeholdery ani znaky mimo slovenčiny |
 | 13 | `pocet_snimok` | Obsahujú PDF exporty rovnaký počet snímok ako editovateľné zdroje a chodí interaktívna verzia offline? | **OK** | formálna: 24 snímok v PPTX = 24 strán v PDF; interaktívna: 21 snímok v HTML = 21 strán v PDF; externé prostriedky (src=) v HTML: 0 – obrázky sú lokálne, písma sú systémové, hlasovanie je sms: URI |
 | 14 | `readme_reprodukcia` | Dá sa projekt reprodukovať podľa README? | **OK** | README (16,717 znakov) menuje všetkých 13 Python skriptov, run_all.py volá fázy v poradí, requirements.txt pokrýva všetky knižnice |
-| 15 | `stav_git` | Je repozitár inicializovaný, synchronizovaný a súkromný? | **WARN** | vetva main, 1 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 2 |
+| 15 | `stav_git` | Je repozitár inicializovaný, synchronizovaný a súkromný? | **OK** | vetva main, 2 commitov, vzdialenosť https://github.com/LukasBalog/VMM.git, viditeľnosť PRIVATE, necommitnuté zmeny: 0 |
 
 ## Detaily, ktoré stoja za čítanie
 
@@ -63,13 +63,12 @@ Generuje ju `src/s07_validation.py`; po akejkoľvek zmene ju stačí spustiť zn
 ### `readme_reprodukcia` – OK
 - **skripty**: ["build_presentation_formal.py", "contact_sheet.py", "palette_check.py", "run_all.py", "s01_audit.py", "s02_preprocess.py", "s03_quality_groups.py", "s04_marketing.py", "s05_clustering.py", "s06_wine_style.py", "s07_validation.py", "wine_config.py", "wine_viz.py"]
 
-### `stav_git` – WARN
+### `stav_git` – OK
 - **vetva**: "main"
 - **vzdialenost**: "https://github.com/LukasBalog/VMM.git"
-- **commity**: 1
+- **commity**: 2
 - **viditeľnosť**: "PRIVATE"
-- **nečisto**: ["M FINAL_REPORT.md", " M src/s07_validation.py"]
 
 ## Záver
 
-**14 / 15** kontrol prešlo. Žiadna kontrola nezlyhala. Varovania (nie sú chybou, vyžadujú rozhodnutie): stav_git.
+**15 / 15** kontrol prešlo. Žiadna kontrola nezlyhala.
