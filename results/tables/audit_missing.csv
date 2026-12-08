@@ -1,0 +1,12 @@
+﻿,chýbanie_token_NaN,sentinel,spolu_postihnuté,podiel_%,popis,jednotka
+density,334,0,334,20.888,Hustota,g/cm³
+pH,0,199,199,12.445,pH,–
+fixedAcidity,56,0,56,3.502,Netekavé kyseliny,g/L (vinné)
+sulphates,27,0,27,1.689,Sírany,g/L (K₂SO₄)
+volatileAcidity,27,0,27,1.689,Prchavé kyseliny,g/L (octové)
+residualSugar,27,0,27,1.689,Zvyškový cukor,g/L
+chlorides,27,0,27,1.689,Chloridy,g/L (NaCl)
+alcohol,27,0,27,1.689,Alkohol,% obj.
+totalSulfurDioxide,27,0,27,1.689,Celkový SO₂,mg/L
+citricAcid,0,0,0,0.0,Kyselina citrónová,g/L
+freeSulfurDioxide,0,0,0,0.0,Voľný SO₂,mg/L

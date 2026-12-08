@@ -1,0 +1,4 @@
+﻿archetyp,n,podiel_pct,priemerná_kvalita,podiel_VYSOKÁ_pct,podiel_NÍZKA_pct,alkohol_medián,prchavé_kyseliny_medián,sírany_medián,cukor_medián
+"Premium profil (veľa alkoholu, málo prchavých kyselín)",271,16.9,6.362,43.5,1.1,11.7,0.34,0.72,2.2
+"Rizikový profil (málo alkoholu, veľa prchavých kyselín)",227,14.2,5.141,0.9,6.2,9.4,0.67,0.55,2.1
+Vyvážený stred (priemerné oba znaky),230,14.4,5.561,6.1,1.7,10.2,0.53,0.6,2.2

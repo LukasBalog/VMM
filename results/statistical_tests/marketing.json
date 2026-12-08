@@ -1,0 +1,1002 @@
+{
+ "n_pozorovani": 1599,
+ "n_imputovane": 1599,
+ "disclaimer": "dataset neobsahuje cenu, predaj ani prieskum zákazníkov; kvalita = senzorické skóre panelu, nie nákupné rozhodnutie; žiadne zistenie nie je kauzálne",
+ "log1p_promenne": [
+  "residualSugar",
+  "chlorides",
+  "sulphates",
+  "totalSulfurDioxide",
+  "freeSulfurDioxide",
+  "fixedAcidity"
+ ],
+ "ordinalita_citlivost_max_abs_zmena_pct": 44.8,
+ "kendall_w": 0.853,
+ "kendall_w_p": 5.732372492430956e-06,
+ "rf_r2": 0.4076,
+ "gb_r2": 0.373,
+ "rf_mae": 0.4694,
+ "asociacia": [
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "n": 1572,
+   "spearman_rho": 0.4796,
+   "CI95_lo": 0.4385,
+   "CI95_hi": 0.5193,
+   "p": 3.366561907385169e-91,
+   "q_BH": 3.7032180981236857e-90
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "n": 1572,
+   "spearman_rho": -0.3785,
+   "CI95_lo": -0.4238,
+   "CI95_hi": -0.3336,
+   "p": 9.954845342894072e-55,
+   "q_BH": 5.47516493859174e-54
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "n": 1572,
+   "spearman_rho": 0.375,
+   "CI95_lo": 0.3325,
+   "CI95_hi": 0.4192,
+   "p": 1.1750548999598171e-53,
+   "q_BH": 4.308534633185996e-53
+  },
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "n": 1599,
+   "spearman_rho": 0.2135,
+   "CI95_lo": 0.1662,
+   "CI95_hi": 0.2629,
+   "p": 6.158952285215761e-18,
+   "q_BH": 1.6937118784343342e-17
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "n": 1572,
+   "spearman_rho": -0.1958,
+   "CI95_lo": -0.2434,
+   "CI95_hi": -0.1434,
+   "p": 4.7897858131991245e-15,
+   "q_BH": 1.0537528789038074e-14
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "n": 1572,
+   "spearman_rho": -0.1906,
+   "CI95_lo": -0.238,
+   "CI95_hi": -0.141,
+   "p": 2.5455322920289593e-14,
+   "q_BH": 4.6668092020530926e-14
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "n": 1265,
+   "spearman_rho": -0.1821,
+   "CI95_lo": -0.2369,
+   "CI95_hi": -0.1267,
+   "p": 6.79960299466329e-11,
+   "q_BH": 1.068509042018517e-10
+  },
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "n": 1543,
+   "spearman_rho": 0.1179,
+   "CI95_lo": 0.0666,
+   "CI95_hi": 0.1665,
+   "p": 3.4032851055547894e-06,
+   "q_BH": 4.679517020137835e-06
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "n": 1599,
+   "spearman_rho": -0.0569,
+   "CI95_lo": -0.1076,
+   "CI95_hi": -0.0074,
+   "p": 0.022883222776915322,
+   "q_BH": 0.027968383394007614
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "n": 1400,
+   "spearman_rho": -0.0453,
+   "CI95_lo": -0.095,
+   "CI95_hi": 0.0084,
+   "p": 0.08988756415646514,
+   "q_BH": 0.09887632057211165
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "n": 1572,
+   "spearman_rho": 0.0317,
+   "CI95_lo": -0.019,
+   "CI95_hi": 0.0809,
+   "p": 0.20954975337268592,
+   "q_BH": 0.20954975337268592
+  }
+ ],
+ "ordinalita": [
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "beta_na_SD": 0.888601863934389,
+   "SE": 0.09506587907661353,
+   "OR_na_SD": 2.431727387667929,
+   "OR_CI95_lo": 2.018334650512791,
+   "OR_CI95_hi": 2.9297906996899252,
+   "t": 9.347221869355096,
+   "p": 2.1169883442500814e-14,
+   "beta_r10_spread": 0.184,
+   "q_BH": 1.1643435893375448e-13,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "beta_na_SD": -0.5915043753236843,
+   "SE": 0.07477141409667996,
+   "OR_na_SD": 0.5534939953932233,
+   "OR_CI95_lo": 0.4780421612382005,
+   "OR_CI95_hi": 0.6408547776264062,
+   "t": -7.910835744778947,
+   "p": 1.3911926665083643e-14,
+   "beta_r10_spread": 0.083,
+   "q_BH": 1.1643435893375448e-13,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "beta_na_SD": 0.3625305188357704,
+   "SE": 0.07560795426310968,
+   "OR_na_SD": 1.436961074695986,
+   "OR_CI95_lo": 1.239042530437116,
+   "OR_CI95_hi": 1.6664941513048723,
+   "t": 4.794872740164256,
+   "p": 6.936234180581417e-06,
+   "beta_r10_spread": 0.125,
+   "q_BH": 2.5432858662131862e-05,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "beta_na_SD": -0.3033260656922297,
+   "SE": 0.1155123694030249,
+   "OR_na_SD": 0.7383583038040751,
+   "OR_CI95_lo": 0.5887637321235484,
+   "OR_CI95_hi": 0.9259622409656676,
+   "t": -2.625918481802751,
+   "p": 0.01436783027409049,
+   "beta_r10_spread": 0.294,
+   "q_BH": 0.03951153325374884,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "beta_na_SD": -0.21326688709523908,
+   "SE": 0.09241701725974942,
+   "OR_na_SD": 0.8079404795519309,
+   "OR_CI95_lo": 0.6740815098243308,
+   "OR_CI95_hi": 0.968381136383223,
+   "t": -2.3076581934669695,
+   "p": 0.028569792738451744,
+   "beta_r10_spread": 0.208,
+   "q_BH": 0.06285354402459384,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "beta_na_SD": 0.11126822985467913,
+   "SE": 0.09605097333101408,
+   "OR_na_SD": 1.1176946657282854,
+   "OR_CI95_lo": 0.9258975590104814,
+   "OR_CI95_hi": 1.349222010189274,
+   "t": 1.1584289674111146,
+   "p": 0.25112238026193995,
+   "beta_r10_spread": 0.157,
+   "q_BH": 0.3452932728601674,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "beta_na_SD": 0.10705585063752505,
+   "SE": 0.08780902238286303,
+   "OR_na_SD": 1.1129964143027784,
+   "OR_CI95_lo": 0.937020767439785,
+   "OR_CI95_hi": 1.3220208786145686,
+   "t": 1.2191896428449278,
+   "p": 0.2285661849223859,
+   "beta_r10_spread": 0.181,
+   "q_BH": 0.3452932728601674,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "beta_na_SD": -0.112154083849722,
+   "SE": 0.07826465563054125,
+   "OR_na_SD": 0.8939065103319193,
+   "OR_CI95_lo": 0.7667819489162114,
+   "OR_CI95_hi": 1.0421070166599689,
+   "t": -1.4330106348280676,
+   "p": 0.1548220744599091,
+   "beta_r10_spread": 0.116,
+   "q_BH": 0.2838404698431667,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "beta_na_SD": -0.062164799777295596,
+   "SE": 0.09068414349773549,
+   "OR_na_SD": 0.9397280070630847,
+   "OR_CI95_lo": 0.7867020270249107,
+   "OR_CI95_hi": 1.1225199591748278,
+   "t": -0.6855090358641138,
+   "p": 0.4935700276121292,
+   "beta_r10_spread": 0.12,
+   "q_BH": 0.6032522559703801,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "beta_na_SD": 0.009840014961519972,
+   "SE": 0.11237413964009701,
+   "OR_na_SD": 1.0098885870948553,
+   "OR_CI95_lo": 0.81024930174906,
+   "OR_CI95_hi": 1.258717478858508,
+   "t": 0.08756476350372774,
+   "p": 0.9305804360579661,
+   "beta_r10_spread": 0.231,
+   "q_BH": 0.9440283410648329,
+   "m_imputacii": 10
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "beta_na_SD": 0.006614402566707015,
+   "SE": 0.09354358025322061,
+   "OR_na_SD": 1.0066363260375966,
+   "OR_CI95_lo": 0.8380051652555547,
+   "OR_CI95_hi": 1.2092010108188933,
+   "t": 0.07070931590176427,
+   "p": 0.9440283410648329,
+   "beta_r10_spread": 0.228,
+   "q_BH": 0.9440283410648329,
+   "m_imputacii": 10
+  }
+ ],
+ "ordinalita_citlivost": [
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "OR_chemicka_imputacia": 1.1176946657282854,
+   "OR_imputacia_s_kvalitou": 1.1822869580319961,
+   "rel_zmena_pct": 5.8
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "OR_chemicka_imputacia": 0.5534939953932233,
+   "OR_imputacia_s_kvalitou": 0.6929347365187286,
+   "rel_zmena_pct": 25.2
+  },
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "OR_chemicka_imputacia": 0.9397280070630847,
+   "OR_imputacia_s_kvalitou": 0.9420474224076871,
+   "rel_zmena_pct": 0.2
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "OR_chemicka_imputacia": 1.0066363260375966,
+   "OR_imputacia_s_kvalitou": 1.0319790611561597,
+   "rel_zmena_pct": 2.5
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "OR_chemicka_imputacia": 0.8079404795519309,
+   "OR_imputacia_s_kvalitou": 0.571232686039501,
+   "rel_zmena_pct": -29.3
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "OR_chemicka_imputacia": 1.1129964143027784,
+   "OR_imputacia_s_kvalitou": 1.2365380452208488,
+   "rel_zmena_pct": 11.1
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "OR_chemicka_imputacia": 0.7383583038040751,
+   "OR_imputacia_s_kvalitou": 0.8755921796022421,
+   "rel_zmena_pct": 18.6
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "OR_chemicka_imputacia": 1.0098885870948553,
+   "OR_imputacia_s_kvalitou": 0.9785911461896222,
+   "rel_zmena_pct": -3.1
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "OR_chemicka_imputacia": 0.8939065103319193,
+   "OR_imputacia_s_kvalitou": 1.093704573513164,
+   "rel_zmena_pct": 22.4
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "OR_chemicka_imputacia": 1.436961074695986,
+   "OR_imputacia_s_kvalitou": 1.3393306240595713,
+   "rel_zmena_pct": -6.8
+  },
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "OR_chemicka_imputacia": 2.431727387667929,
+   "OR_imputacia_s_kvalitou": 1.3419554132454419,
+   "rel_zmena_pct": -44.8
+  }
+ ],
+ "proporcionalita_odds": [
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "beta": -0.40192565828858084,
+   "SE": 0.15320483194127488,
+   "p": 0.00870434832105639
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "beta": -0.90594401574557,
+   "SE": 0.1433342251409363,
+   "p": 2.607177926440329e-10
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "beta": -0.1571611866332989,
+   "SE": 0.20610027255742333,
+   "p": 0.445733481206505
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "beta": -0.4318184829205397,
+   "SE": 0.13316283238345447,
+   "p": 0.0011836734864071555
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "beta": -0.21366372098659356,
+   "SE": 0.15544154309177077,
+   "p": 0.1692679097077261
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "beta": 0.1373098107866082,
+   "SE": 0.21269164642370306,
+   "p": 0.5185503647015021
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "beta": 0.6259397797675942,
+   "SE": 0.2539710498219542,
+   "p": 0.013716216732412231
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "density",
+   "popis": "Hustota",
+   "beta": 0.37222929107683156,
+   "SE": 0.20270054003230506,
+   "p": 0.0663057967655342
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "pH",
+   "popis": "pH",
+   "beta": -0.5385334215320472,
+   "SE": 0.17441569762458892,
+   "p": 0.0020175062499519702
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "beta": 0.09595230461141493,
+   "SE": 0.20521755915361375,
+   "p": 0.640096547518354
+  },
+  {
+   "rez": "kvalita ≥ 5",
+   "n": 1599,
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "beta": 0.4758841655868956,
+   "SE": 0.20586870549425074,
+   "p": 0.020800254838113593
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "beta": 0.13842174496799933,
+   "SE": 0.1197793354794471,
+   "p": 0.24782859764638387
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "beta": -0.5150483629333081,
+   "SE": 0.12805130586433827,
+   "p": 5.765630110647813e-05
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "beta": 0.2368633240415767,
+   "SE": 0.14356423457831885,
+   "p": 0.09896810236323554
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "beta": 0.04634507371355397,
+   "SE": 0.1082871814212278,
+   "p": 0.6686634909414731
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "beta": -0.45635464950569643,
+   "SE": 0.14012412419231346,
+   "p": 0.0011268032039074877
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "beta": -0.1356082091720678,
+   "SE": 0.11830294314907476,
+   "p": 0.25167962498489393
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "beta": -0.08320620121109636,
+   "SE": 0.13013093658476702,
+   "p": 0.5225603482277019
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "density",
+   "popis": "Hustota",
+   "beta": -0.017462176826421864,
+   "SE": 0.14374751782925155,
+   "p": 0.9033123517396983
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "pH",
+   "popis": "pH",
+   "beta": -0.04092598638894276,
+   "SE": 0.11277450248983605,
+   "p": 0.7166787955877276
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "beta": 0.27421647396213666,
+   "SE": 0.09682217596097922,
+   "p": 0.004623384078671245
+  },
+  {
+   "rez": "kvalita ≥ 7",
+   "n": 1599,
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "beta": 0.838269405437955,
+   "SE": 0.11889359798189228,
+   "p": 1.7816727798728614e-12
+  }
+ ],
+ "proporcionalita_nezhoda": [
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "beta_rez1": 0.4758841655868956,
+   "beta_rez2": 0.838269405437955,
+   "beta_rozdiel": -0.3623852398510594,
+   "z_nezhody": -1.524328607601808,
+   "p_nezhody": 0.12742664430719372
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "beta_rez1": -0.21366372098659356,
+   "beta_rez2": -0.45635464950569643,
+   "beta_rozdiel": 0.24269092851910287,
+   "z_nezhody": 1.1596638990306436,
+   "p_nezhody": 0.24618567386105594
+  },
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "beta_rez1": -0.1571611866332989,
+   "beta_rez2": 0.2368633240415767,
+   "beta_rozdiel": -0.3940245106748756,
+   "z_nezhody": -1.568735836972162,
+   "p_nezhody": 0.116709504526661
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "beta_rez1": 0.37222929107683156,
+   "beta_rez2": -0.017462176826421864,
+   "beta_rozdiel": 0.38969146790325343,
+   "z_nezhody": 1.5681925984882146,
+   "p_nezhody": 0.11683619122351767
+  },
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "beta_rez1": -0.40192565828858084,
+   "beta_rez2": 0.13842174496799933,
+   "beta_rozdiel": -0.5403474032565801,
+   "z_nezhody": -2.7785559132951625,
+   "p_nezhody": 0.005460111537856363
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "beta_rez1": 0.1373098107866082,
+   "beta_rez2": -0.1356082091720678,
+   "beta_rozdiel": 0.27291801995867604,
+   "z_nezhody": 1.121370595291552,
+   "p_nezhody": 0.26213014718807215
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "beta_rez1": -0.5385334215320472,
+   "beta_rez2": -0.04092598638894276,
+   "beta_rozdiel": -0.49760743514310446,
+   "z_nezhody": -2.39580908089935,
+   "p_nezhody": 0.016583725797515717
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "beta_rez1": -0.4318184829205397,
+   "beta_rez2": 0.04634507371355397,
+   "beta_rozdiel": -0.47816355663409366,
+   "z_nezhody": -2.7859383435215705,
+   "p_nezhody": 0.005337302258777481
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "beta_rez1": 0.09595230461141493,
+   "beta_rez2": 0.27421647396213666,
+   "beta_rozdiel": -0.17826416935072173,
+   "z_nezhody": -0.7856113651828084,
+   "p_nezhody": 0.43209520410585023
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "beta_rez1": 0.6259397797675942,
+   "beta_rez2": -0.08320620121109636,
+   "beta_rozdiel": 0.7091459809786905,
+   "z_nezhody": 2.485015771969689,
+   "p_nezhody": 0.01295456950005293
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "beta_rez1": -0.90594401574557,
+   "beta_rez2": -0.5150483629333081,
+   "beta_rozdiel": -0.3908956528122619,
+   "z_nezhody": -2.0337688751188834,
+   "p_nezhody": 0.041974904087004404
+  }
+ ],
+ "permutacna_dolezitost": [
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "perm_imp_RF": 0.2825323754912524,
+   "perm_imp_RF_sd": 0.0344191125494733,
+   "perm_imp_GB": 0.23971408440185177
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "perm_imp_RF": 0.14948472650226435,
+   "perm_imp_RF_sd": 0.021771766824249906,
+   "perm_imp_GB": 0.136895792123253
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "perm_imp_RF": 0.10638602857832877,
+   "perm_imp_RF_sd": 0.018676082594468048,
+   "perm_imp_GB": 0.10810276245384054
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "perm_imp_RF": 0.038625095831001724,
+   "perm_imp_RF_sd": 0.006354016795100065,
+   "perm_imp_GB": 0.0730150375326943
+  },
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "perm_imp_RF": 0.016443822697729305,
+   "perm_imp_RF_sd": 0.012640872462849758,
+   "perm_imp_GB": 0.019997097769920612
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "perm_imp_RF": 0.015978508308910816,
+   "perm_imp_RF_sd": 0.011859298143405406,
+   "perm_imp_GB": 0.019764155977593723
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "perm_imp_RF": 0.012252535148987808,
+   "perm_imp_RF_sd": 0.007172755754031184,
+   "perm_imp_GB": 0.009973033779941699
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "perm_imp_RF": 0.01066890990957661,
+   "perm_imp_RF_sd": 0.0038826999320441544,
+   "perm_imp_GB": 0.025087453373522296
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "perm_imp_RF": 0.009122800009768547,
+   "perm_imp_RF_sd": 0.007299868946870438,
+   "perm_imp_GB": 0.008700637689600764
+  },
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "perm_imp_RF": 0.007607331547623228,
+   "perm_imp_RF_sd": 0.007712333391923035,
+   "perm_imp_GB": 0.012291696498714443
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "perm_imp_RF": 0.0074099896956354,
+   "perm_imp_RF_sd": 0.009481259545543784,
+   "perm_imp_GB": 0.00794598638589169
+  }
+ ],
+ "shap": [
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "mean_abs_shap": 0.23733809442040388,
+   "smer_spearman": 0.9388763738803055
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "mean_abs_shap": 0.16831052177699798,
+   "smer_spearman": 0.9031324360724776
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "mean_abs_shap": 0.11611438835067285,
+   "smer_spearman": -0.9332609734673171
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "mean_abs_shap": 0.0816632954357476,
+   "smer_spearman": -0.6950770026240041
+  },
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "mean_abs_shap": 0.04742239571541191,
+   "smer_spearman": 0.5417066272594118
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "mean_abs_shap": 0.04688995974125539,
+   "smer_spearman": -0.8621284168861464
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "mean_abs_shap": 0.04195301465083469,
+   "smer_spearman": -0.9062968195794787
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "mean_abs_shap": 0.040096741718057646,
+   "smer_spearman": -0.20724819170244219
+  },
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "mean_abs_shap": 0.03917999787870835,
+   "smer_spearman": -0.575962919781551
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "mean_abs_shap": 0.028452161326040008,
+   "smer_spearman": 0.022753268906830895
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "mean_abs_shap": 0.026741869425703006,
+   "smer_spearman": 0.763272832637473
+  }
+ ],
+ "predikcne_modely": {
+  "Random Forest": {
+   "R2_mean_fold": 0.4046,
+   "R2_sd_fold": 0.0921,
+   "n_foldov": 5,
+   "n_opakovani": 25,
+   "R2_poolovane": 0.4076,
+   "MAE_poolovane": 0.4694,
+   "referenca_konstanta_R2": -0.0012,
+   "referenca_konstanta_MAE": 0.6836,
+   "znizenie_MAE_voci_referencii_pct": 31.3
+  },
+  "Gradient Boosting": {
+   "R2_mean_fold": 0.3695,
+   "R2_sd_fold": 0.0999,
+   "n_foldov": 5,
+   "n_opakovani": 25,
+   "R2_poolovane": 0.373,
+   "MAE_poolovane": 0.4897,
+   "referenca_konstanta_R2": -0.0012,
+   "referenca_konstanta_MAE": 0.6836,
+   "znizenie_MAE_voci_referencii_pct": 28.4
+  }
+ },
+ "archetypy": [
+  {
+   "archetyp": "Premium profil (veľa alkoholu, málo prchavých kyselín)",
+   "n": 271,
+   "podiel_pct": 16.9,
+   "priemerná_kvalita": 6.362,
+   "podiel_VYSOKÁ_pct": 43.5,
+   "podiel_NÍZKA_pct": 1.1,
+   "alkohol_medián": 11.7,
+   "prchavé_kyseliny_medián": 0.34,
+   "sírany_medián": 0.72,
+   "cukor_medián": 2.2
+  },
+  {
+   "archetyp": "Rizikový profil (málo alkoholu, veľa prchavých kyselín)",
+   "n": 227,
+   "podiel_pct": 14.2,
+   "priemerná_kvalita": 5.141,
+   "podiel_VYSOKÁ_pct": 0.9,
+   "podiel_NÍZKA_pct": 6.2,
+   "alkohol_medián": 9.4,
+   "prchavé_kyseliny_medián": 0.67,
+   "sírany_medián": 0.55,
+   "cukor_medián": 2.1
+  },
+  {
+   "archetyp": "Vyvážený stred (priemerné oba znaky)",
+   "n": 230,
+   "podiel_pct": 14.4,
+   "priemerná_kvalita": 5.561,
+   "podiel_VYSOKÁ_pct": 6.1,
+   "podiel_NÍZKA_pct": 1.7,
+   "alkohol_medián": 10.2,
+   "prchavé_kyseliny_medián": 0.53,
+   "sírany_medián": 0.6,
+   "cukor_medián": 2.2
+  }
+ ],
+ "odporucania": [
+  {
+   "nález_id": "N1",
+   "nález": "Alkohol je najsilnejší asociovaný znak: ρ = +0.48, OR na 1 SD = 2.43, ε² = 0.26, a zároveň najdôležitejší predikčný znak",
+   "marketing_odporúčanie": "Alkohol komunikovať ako popis štýlu a tela vína („plné, zreulé víno“), nie ako nálepka „kvalita“; vo vlajkovej rade cieľovať na hornú tretinu distribúcie.",
+   "status_dôkazu": "ASOCIÁCIA + PREDIKCIA",
+   "co_nie_je_podložené": "cena, ktorú je zákazník ochotný zaplatiť – v dátach nie je cena"
+  },
+  {
+   "nález_id": "N2",
+   "nález": "Prchavé kyseliny majú najsilnejší záporný vzťah: ρ = -0.38, OR = 0.55; medián klesá z 0,68 na 0,37 g/L medzi nízkou a vysokou skupinou",
+   "marketing_odporúčanie": "Postaviť kvalitatívny príbeh na „čistote“ vína: kontrola fermentácie a hygieny je merateľná, dá sa preložiť do receptúry aj do komunikácie (octové tóny = vada).",
+   "status_dôkazu": "ASOCIÁCIA + PREDIKCIA",
+   "co_nie_je_podložené": "že ide o jediný dôvod nespokojnosti zákazníkov (bez prieskumu)"
+  },
+  {
+   "nález_id": "N3",
+   "nález": "Sírany sú tretí najsilnejší signál (ρ = +0.38, OR = 1.44), pre zákazníka však negatívne konotované",
+   "marketing_odporúčanie": "Nevypichovať navonok (pojem „siričitany“ je negatívny), používať vnútorne ako kontrolný parameter receptúry; navonok hovoriť o štruktúre a starnutí vína.",
+   "status_dôkazu": "ASOCIÁCIA (vnútorné použitie)",
+   "co_nie_je_podložené": "reakcia zákazníka na slovo „siričitany“ – nemerané"
+  },
+  {
+   "nález_id": "N4",
+   "nález": "Zvyškový cukor s kvalitou nesúvisí ani v jednej metóde (ρ = +0.03, ε² = 0.002, v Dunnovom post-hoc žiadna dvojica skupín)",
+   "marketing_odporúčanie": "Neviesť kampaň „suché = kvalitné“. Cukor je os preferencie, nie os kvality – segmentovať podľa chuti a v nej nesúťažiť argumentom kvality.",
+   "status_dôkazu": "ASOCIÁCIA – silný nulový nález",
+   "co_nie_je_podložené": "obľuba sladších vín v konkrétnom segmente (nezisťovalo sa)"
+  },
+  {
+   "nález_id": "N5",
+   "nález": "Archetyp „premium profil“ (n = 271) má 43.5 % vysoko hodnotených vzoriek oproti 6.1 % vo vyváženom strede (n = 230)",
+   "marketing_odporúčanie": "Portfólo členiť, nie zjednocovať: vlajková rada podľa cieľového profilu, doplnková rada ponechaná – ide o zloženie portfólia, nie o zmenu vína.",
+   "status_dôkazu": "ASOCIÁCIA (skupinové porovnanie)",
+   "co_nie_je_podložené": "dopyt po vlajkovej rade – bez dát o predaji"
+  },
+  {
+   "nález_id": "N6",
+   "nález": "Model s 11 chemickými znakmi vysvetľuje len R² = 0.41 (GroupKFold) – veľká časť skóre panelu v chemii nie je",
+   "marketing_odporúčanie": "Príbeh, odroda, ročník a obec pôvodu nie sú kozmetika – sú to premenné, ktoré v dátach chýbajú a model ich nenahradí. Komunikácia ich má pomenovať.",
+   "status_dôkazu": "HYPOTÉZA odvodená z limitácie modelu",
+   "co_nie_je_podložené": "že príbeh zvyšuje predajnú hodnotu – absentuje v dátach"
+  }
+ ],
+ "shap_meta": {
+  "model": "GradientBoostingRegressor, cieľ = skóre kvality",
+  "n_pozadia": 300,
+  "base_hodnota": 5.6815,
+  "podiel_variacie_top2": 0.106
+ },
+ "skupina_vysoka": "Vysoká (7–8)",
+ "epsilon2": {
+  "alcohol": 0.2584,
+  "volatileAcidity": 0.1474,
+  "sulphates": 0.1415,
+  "totalSulfurDioxide": 0.0657,
+  "citricAcid": 0.0567,
+  "density": 0.0413,
+  "chlorides": 0.0401,
+  "fixedAcidity": 0.0185,
+  "freeSulfurDioxide": 0.0172,
+  "pH": 0.015,
+  "residualSugar": 0.002
+ },
+ "top4_zhodne_vsetkymi_metodami": [
+  "alcohol",
+  "sulphates",
+  "volatileAcidity"
+ ],
+ "top4_podla_metody": {
+  "asociacia": [
+   "alcohol",
+   "volatileAcidity",
+   "sulphates",
+   "citricAcid"
+  ],
+  "ordinalna_regresia": [
+   "alcohol",
+   "volatileAcidity",
+   "sulphates",
+   "totalSulfurDioxide"
+  ],
+  "permutacia": [
+   "alcohol",
+   "sulphates",
+   "volatileAcidity",
+   "totalSulfurDioxide"
+  ],
+  "shap": [
+   "alcohol",
+   "sulphates",
+   "volatileAcidity",
+   "totalSulfurDioxide"
+  ]
+ },
+ "rounding": "hranice kvartilov sú na figure zaokrúhlené na 1 (alkohol, % obj.) a 2 (prchavé kyseliny, g/L) desatinné miesta; JSON positioning_best/worst uchováva presné bin edges",
+ "positioning_best": {
+  "alcohol": "(11.1, 14.9]",
+  "volatileAcidity": "(0.119, 0.39]",
+  "popis": "alkohol 11,1–14,9 % obj., prchavé kyseliny 0,12–0,39 g/L",
+  "n": 160,
+  "vysoka_pct": 46.9
+ },
+ "positioning_worst": {
+  "alcohol": "(10.2, 11.1]",
+  "volatileAcidity": "(0.64, 1.58]",
+  "popis": "alkohol 10,2–11,1 % obj., prchavé kyseliny 0,64–1,58 g/L",
+  "n": 67,
+  "vysoka_pct": 0.0
+ },
+ "marginal_alcohol_pp": 31.78,
+ "marginal_alcohol_rozsah": [
+  9.42,
+  12.69
+ ],
+ "marginal_alcohol_pravdepodobnost": [
+  3.99,
+  35.78
+ ],
+ "marginal_jednotka": "percentá (0–100), nie pravdepodobnosť 0–1; b. b. = percentuálne body",
+ "marginal_metoda": "ordinálny logit fitnutý samostatne pre 10 MICE imputácií, krivka je priemer; ostatných 10 znakov = medián standardizovanej matice; bod = 2. a 98. percentil alkoholu",
+ "marginal_kontrola": {
+  "P_na_mediane_alkoholu_pct": 7.18,
+  "empiricky_podiel_VYSOKA_pct": 13.57,
+  "poznamka": "krivka je modelová, nie podiel vzoriek – medián ostatných znakov nie je priemer populácie, preto sa hodnotia len zmeny pozdĺž osi x"
+ }
+}

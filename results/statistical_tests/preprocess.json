@@ -1,0 +1,78 @@
+{
+ "seed": 42,
+ "m_imputations": 10,
+ "log1p_vars": [
+  "residualSugar",
+  "chlorides",
+  "sulphates",
+  "totalSulfurDioxide",
+  "freeSulfurDioxide",
+  "fixedAcidity"
+ ],
+ "n_rows": 1599,
+ "orezane_bunky_imputacia_s_kvalitou": {
+  "fixedAcidity": 37,
+  "volatileAcidity": 16,
+  "residualSugar": 22,
+  "chlorides": 12,
+  "totalSulfurDioxide": 5,
+  "density": 22,
+  "pH": 8,
+  "sulphates": 23,
+  "alcohol": 23
+ },
+ "imputation_R2_KV5": {
+  "residualSugar": 0.092,
+  "sulphates": 0.216,
+  "chlorides": 0.251,
+  "volatileAcidity": 0.417,
+  "freeSulfurDioxide": 0.641,
+  "totalSulfurDioxide": 0.671,
+  "citricAcid": 0.674,
+  "alcohol": 0.686,
+  "pH": 0.707,
+  "density": 0.853,
+  "fixedAcidity": 0.875
+ },
+ "imputation_worst_var": "residualSugar",
+ "imputation_worst_R2": 0.092,
+ "rho_spread_across_imputations_max": 0.0343,
+ "rho_spread_mean": 0.017,
+ "n_complete_case": 1067,
+ "n_deduplicated": 1477,
+ "sensitivity_max_abs_rho_diff": 0.0282,
+ "quality_group_counts": {
+  "Stredne nízka (5)": 681,
+  "Stredne vysoká (6)": 638,
+  "Vysoká (7–8)": 217,
+  "Nízka (3–4)": 63
+ },
+ "P3b_orezane_buniek_spolu": 1587,
+ "P3b_orezane_podla_znaku": {
+  "fixedAcidity": 388,
+  "volatileAcidity": 94,
+  "citricAcid": 0,
+  "residualSugar": 217,
+  "chlorides": 103,
+  "freeSulfurDioxide": 0,
+  "totalSulfurDioxide": 95,
+  "density": 200,
+  "pH": 45,
+  "sulphates": 217,
+  "alcohol": 228
+ },
+ "P3b_dovod": "MICE ťahy na log1p škále majú po expm1 ťažký pravostranný chvost – bez orezu produkujú fyzikálne nemožné hodnoty (zvyškový cukor v miliónoch g/L); orez na pozorovaný rozsah je zdokumentované obmedzenie, ktoré miernie znižuje variabilitu imputovaných hodnôt",
+ "P3b_max_pred_orezom": {
+  "fixedAcidity": 459.1,
+  "volatileAcidity": 2.7,
+  "citricAcid": 1.0,
+  "residualSugar": 2548277.1,
+  "chlorides": 1.0,
+  "freeSulfurDioxide": 72.0,
+  "totalSulfurDioxide": 2307.5,
+  "density": 1.0,
+  "pH": 4.1,
+  "sulphates": 177.1,
+  "alcohol": 56.5
+ }
+}

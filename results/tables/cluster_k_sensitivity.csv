@@ -1,0 +1,4 @@
+﻿k,silhouette,davies_bouldin,ARI_bootstrap,ARI_min,cramers_V_kvalita,p_chi2,min_podiel_VYSOKÁ_pct,max_podiel_VYSOKÁ_pct,rozpätie_VYSOKÁ_pct,primárne
+2,0.194,1.9874,0.9267,0.8525,0.2856,4.351966226250234e-28,6.4,24.1,17.7,True
+3,0.148,1.9136,0.8732,0.6253,0.2381,1.7343861964692793e-36,5.2,27.2,22.0,False
+4,0.1618,1.6798,0.8382,0.4548,0.1913,4.247577820580847e-33,5.4,28.3,22.9,False

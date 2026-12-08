@@ -1,0 +1,17 @@
+# Textové súbory: v repozitári LF, v pracovnej kópii to zvládne aj Windows.
+# Bez toho git pri každom dotyku prepisuje koncovky riadkov (varovania pri add).
+* text=auto eol=lf
+
+# Zdrojové dáta sa normalizovať NESMÚ: s07_validation.py overuje SHA-256
+# originálu, takže aj zmena koncovky riadku by po clone znamenala zlyhanie
+# kontroly „originál nedotknutý“.
+data/original/* binary
+*.png binary
+*.pdf binary
+*.pptx binary
+*.npz binary
+*.npy binary
+*.zip binary
+
+# exporty z Powerpointu/Excelu majú vlastné koncovky riadkov
+*.ps1 text eol=crlf

@@ -1,0 +1,571 @@
+{
+ "n": 1599,
+ "znaky": [
+  "fixedAcidity",
+  "volatileAcidity",
+  "citricAcid",
+  "residualSugar",
+  "chlorides",
+  "freeSulfurDioxide",
+  "totalSulfurDioxide",
+  "density",
+  "pH",
+  "sulphates",
+  "alcohol"
+ ],
+ "k_rozsah": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "deklaracia": "11 chemických znakov; quality/skupina_kvality nevstúpili do výberu znakov, škálovania, redukcie dimenzií, fitovania ani výberu k – overené assert_no_quality() a statickou kontrolou v s07",
+ "transformacia": "log1p pre ['residualSugar', 'chlorides', 'sulphates', 'totalSulfurDioxide', 'freeSulfurDioxide', 'fixedAcidity'], potom StandardScaler",
+ "vzdialenost": "euklidovská v štandardizovanom (log1p) priestore",
+ "dbscan": {
+  "eps_92_percentil_k_distancie": 3.1661,
+  "min_samples": 15,
+  "n_zhlukov": 2,
+  "n_hluk": 41,
+  "silhouette_mimo_hluku": 0.4824
+ },
+ "gap": {
+  "k": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "gap": [
+   1.4165499546923108,
+   1.4193318691292731,
+   1.4662815207555138,
+   1.5077871589208804,
+   1.5594045993392367,
+   1.584208702558552,
+   1.6148976455288153,
+   1.630253723479008
+  ],
+  "sk": [
+   0.007872831782686383,
+   0.008398743835057046,
+   0.008144710085516593,
+   0.008661423378992101,
+   0.007785838710486963,
+   0.008027440569392016,
+   0.008338063678703753,
+   0.008083015110008836
+  ],
+  "k_podla_1se": 1,
+  "log_W": [
+   9.775028985632325,
+   9.584324406016888,
+   9.475722217366433,
+   9.379723913055814,
+   9.2903005827547,
+   9.229656408292005,
+   9.16978300364378,
+   9.126099190328588
+  ],
+  "prirastok": [
+   0.0028,
+   0.0469,
+   0.0415,
+   0.0516,
+   0.0248,
+   0.0307,
+   0.0154
+  ],
+  "prirastok_nad_se": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "gap_citanie": "prechod od 1. k 2. zhluku pridá ku gapu len 0.003 pri SE 0.008 – je to v hladine šumu, a preto pravidlo 1 SE volí k = 1; prírastky od k = 3 ďalej SE presahujú (6 z 7 krokov), čo spolu s plochým dendrogramom nasvedčuje skôr kontinuu než ostrým ostrovom",
+ "gap_pozn": "gap = E_b[log W_ref] – log W, SE zo smerodajnej odchýlky log W_ref (B = 20); referenčné dáta sú rovnomerné v krabici obalujúcej dáta, ktorú v 11 rozmeroch nafukujú outlieri – preto je gap v týchto dátach málo rozhodujúci a nepoužívame ho ako jediný dôvod pre voľbu k",
+ "indexy": [
+  {
+   "metóda": "K-Means",
+   "k": 2,
+   "silhouette": 0.19401164417885716,
+   "davies_bouldin": 1.9873962823588738,
+   "calinski_harabasz": 335.88145484687954,
+   "inertia": 14532.51720614456
+  },
+  {
+   "metóda": "Ward",
+   "k": 2,
+   "silhouette": 0.13164071237994712,
+   "davies_bouldin": 2.3068772687477415,
+   "calinski_harabasz": 247.67964148679994,
+   "inertia": 15227.377354996957
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 2,
+   "silhouette": 0.19033859775081025,
+   "davies_bouldin": 2.0477825030722467,
+   "calinski_harabasz": 298.26733463645115,
+   "inertia": 14820.934485945822
+  },
+  {
+   "metóda": "K-Means",
+   "k": 3,
+   "silhouette": 0.14795230446059301,
+   "davies_bouldin": 1.9135754811811847,
+   "calinski_harabasz": 278.4556563393146,
+   "inertia": 13039.1084085452
+  },
+  {
+   "metóda": "Ward",
+   "k": 3,
+   "silhouette": 0.1272871833726138,
+   "davies_bouldin": 2.2689982836593816,
+   "calinski_harabasz": 213.019985462901,
+   "inertia": 13883.031198016855
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 3,
+   "silhouette": 0.11009510703541456,
+   "davies_bouldin": 2.363957100168145,
+   "calinski_harabasz": 218.76315204487065,
+   "inertia": 13804.613170502245
+  },
+  {
+   "metóda": "K-Means",
+   "k": 4,
+   "silhouette": 0.1613760620528647,
+   "davies_bouldin": 1.6796646905377586,
+   "calinski_harabasz": 258.6451756729431,
+   "inertia": 11832.651997616806
+  },
+  {
+   "metóda": "Ward",
+   "k": 4,
+   "silhouette": 0.13322817102198437,
+   "davies_bouldin": 1.9683220526128777,
+   "calinski_harabasz": 195.14535948674694,
+   "inertia": 12866.44230350987
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 4,
+   "silhouette": 0.12669120401359932,
+   "davies_bouldin": 1.9495376309577224,
+   "calinski_harabasz": 212.65847292532035,
+   "inertia": 12563.709731913876
+  },
+  {
+   "metóda": "K-Means",
+   "k": 5,
+   "silhouette": 0.15923537806759513,
+   "davies_bouldin": 1.5885905790175479,
+   "calinski_harabasz": 248.55797807229615,
+   "inertia": 10832.439653834015
+  },
+  {
+   "metóda": "Ward",
+   "k": 5,
+   "silhouette": 0.12398430999996465,
+   "davies_bouldin": 1.9285685202386529,
+   "calinski_harabasz": 182.5508479549189,
+   "inertia": 12063.000208449595
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 5,
+   "silhouette": 0.1180060720181032,
+   "davies_bouldin": 1.8670912976380798,
+   "calinski_harabasz": 176.2024101414029,
+   "inertia": 12196.253880813572
+  },
+  {
+   "metóda": "K-Means",
+   "k": 6,
+   "silhouette": 0.15498994691977308,
+   "davies_bouldin": 1.63684079911475,
+   "calinski_harabasz": 231.06498519755897,
+   "inertia": 10195.037979335502
+  },
+  {
+   "metóda": "Ward",
+   "k": 6,
+   "silhouette": 0.12885470496610998,
+   "davies_bouldin": 1.8338585136175574,
+   "calinski_harabasz": 177.00614632314577,
+   "inertia": 11307.074057847072
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 6,
+   "silhouette": 0.1412682296033366,
+   "davies_bouldin": 1.5852864226302323,
+   "calinski_harabasz": 168.53442279834277,
+   "inertia": 11503.714658078698
+  },
+  {
+   "metóda": "K-Means",
+   "k": 7,
+   "silhouette": 0.1586593301011581,
+   "davies_bouldin": 1.5873237122129944,
+   "calinski_harabasz": 220.67845486809125,
+   "inertia": 9602.540747562718
+  },
+  {
+   "metóda": "Ward",
+   "k": 7,
+   "silhouette": 0.08768540542418989,
+   "davies_bouldin": 1.89466779445637,
+   "calinski_harabasz": 165.41554350721222,
+   "inertia": 10834.498360694763
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 7,
+   "silhouette": 0.12204651589221083,
+   "davies_bouldin": 1.7063361869357563,
+   "calinski_harabasz": 175.05182430791305,
+   "inertia": 10597.42345767671
+  },
+  {
+   "metóda": "K-Means",
+   "k": 8,
+   "silhouette": 0.15721046658214408,
+   "davies_bouldin": 1.5425720954680424,
+   "calinski_harabasz": 208.6572419468399,
+   "inertia": 9170.301690661649
+  },
+  {
+   "metóda": "Ward",
+   "k": 8,
+   "silhouette": 0.09187072063185878,
+   "davies_bouldin": 1.9138705322774714,
+   "calinski_harabasz": 158.18041411502344,
+   "inertia": 10371.153608639035
+  },
+  {
+   "metóda": "GMM (tied)",
+   "k": 8,
+   "silhouette": 0.1215651613686709,
+   "davies_bouldin": 1.7420832968742261,
+   "calinski_harabasz": 157.0262748945571,
+   "inertia": 10402.299540793643
+  }
+ ],
+ "volba_k": {
+  "hlasy": {
+   "silhouette": 2,
+   "davies_bouldin": 8,
+   "calinski_harabasz": 2,
+   "elbow": 5,
+   "gap_1se": 1
+  },
+  "konsenzus_modus": 2,
+  "pocet_hlasov_modu": 2,
+  "priemer_hlasov": 3.6
+ },
+ "k_vybrane": 2,
+ "metoda_vybrana": "K-Means",
+ "popis_zhlukov": {
+  "1": "viac: ph, prchavé kyseliny | menej: kyselina citrónová, netekavé kyseliny, sírany",
+  "2": "viac: kyselina citrónová, netekavé kyseliny, sírany | menej: ph, prchavé kyseliny, voľný so₂"
+ },
+ "velkosti_zhlukov": {
+  "1": 951,
+  "2": 648
+ },
+ "pca_var1": 0.2593,
+ "pca_var12": 0.4398,
+ "kvalita_po_zhlukovani": {
+  "crosstab_pct": {
+   "1": {
+    "Nízka (3–4)": 5.2,
+    "Stredne nízka (5)": 50.2,
+    "Stredne vysoká (6)": 38.3,
+    "Vysoká (7–8)": 6.4
+   },
+   "2": {
+    "Nízka (3–4)": 2.2,
+    "Stredne nízka (5)": 31.5,
+    "Stredne vysoká (6)": 42.3,
+    "Vysoká (7–8)": 24.1
+   }
+  },
+  "prehlad": [
+   {
+    "zhluk": 1,
+    "n": 951,
+    "podiel_pct": 59.5,
+    "medián_kvality": 5.0,
+    "priemer_kvality": 5.457,
+    "podiel_NÍZKA_pct": 5.2,
+    "podiel_STREDNIE_NÍZKA_pct": 50.2,
+    "podiel_STREDNIE_VYSOKÁ_pct": 38.3,
+    "podiel_VYSOKÁ_pct": 6.4
+   },
+   {
+    "zhluk": 2,
+    "n": 648,
+    "podiel_pct": 40.5,
+    "medián_kvality": 6.0,
+    "priemer_kvality": 5.898,
+    "podiel_NÍZKA_pct": 2.2,
+    "podiel_STREDNIE_NÍZKA_pct": 31.5,
+    "podiel_STREDNIE_VYSOKÁ_pct": 42.3,
+    "podiel_VYSOKÁ_pct": 24.1
+   }
+  ],
+  "dvojice": [
+   {
+    "zhluk_A": 1,
+    "zhluk_B": 2,
+    "U": 219683.0,
+    "p": 5.788438078446284e-26,
+    "p_Bonferroni": 5.788438078446284e-26,
+    "pravdepodobnost_prevahy": -0.287
+   }
+  ],
+  "chi2": 130.4379853171398,
+  "p": 4.351966226250234e-28,
+  "dof": 3,
+  "cramers_V": 0.2856,
+  "kruskal_H": 111.04482765856083,
+  "kruskal_p": 5.784773162910545e-26
+ },
+ "chemia_testy": [
+  {
+   "premenná": "citricAcid",
+   "popis": "Kyselina citrónová",
+   "H": 937.402995412322,
+   "epsilon2": 0.5864,
+   "p": 7.261740298356365e-206,
+   "jednotka": "g/L",
+   "medzizhlukove_rozpetie": 0.33
+  },
+  {
+   "premenná": "fixedAcidity",
+   "popis": "Netekavé kyseliny",
+   "H": 706.0317256272928,
+   "epsilon2": 0.4415,
+   "p": 1.4590620161522421e-155,
+   "jednotka": "g/L",
+   "medzizhlukove_rozpetie": 2.25
+  },
+  {
+   "premenná": "volatileAcidity",
+   "popis": "Prchavé kyseliny",
+   "H": 498.4787918808183,
+   "epsilon2": 0.3115,
+   "p": 2.0368332504467143e-110,
+   "jednotka": "g/L",
+   "medzizhlukove_rozpetie": 0.21
+  },
+  {
+   "premenná": "pH",
+   "popis": "pH",
+   "H": 482.54245509821635,
+   "epsilon2": 0.3015,
+   "p": 5.977424964045634e-107,
+   "jednotka": "–",
+   "medzizhlukove_rozpetie": 0.17
+  },
+  {
+   "premenná": "sulphates",
+   "popis": "Sírany",
+   "H": 298.0710506556868,
+   "epsilon2": 0.186,
+   "p": 8.670195914372065e-67,
+   "jednotka": "g/L",
+   "medzizhlukove_rozpetie": 0.13
+  },
+  {
+   "premenná": "density",
+   "popis": "Hustota",
+   "H": 150.7589225385624,
+   "epsilon2": 0.0938,
+   "p": 1.1832595721345855e-34,
+   "jednotka": "g/cm³",
+   "medzizhlukove_rozpetie": 0.001
+  },
+  {
+   "premenná": "alcohol",
+   "popis": "Alkohol",
+   "H": 48.10777083151608,
+   "epsilon2": 0.0295,
+   "p": 4.0342449514886755e-12,
+   "jednotka": "% obj.",
+   "medzizhlukove_rozpetie": 0.5
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "popis": "Voľný SO₂",
+   "H": 37.947869714555026,
+   "epsilon2": 0.0231,
+   "p": 7.26603647508813e-10,
+   "jednotka": "mg/L",
+   "medzizhlukove_rozpetie": 4.0
+  },
+  {
+   "premenná": "residualSugar",
+   "popis": "Zvyškový cukor",
+   "H": 33.90855954119311,
+   "epsilon2": 0.0206,
+   "p": 5.776400939339166e-09,
+   "jednotka": "g/L",
+   "medzizhlukove_rozpetie": 0.2
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "popis": "Celkový SO₂",
+   "H": 31.59510308743312,
+   "epsilon2": 0.0192,
+   "p": 1.899078701330657e-08,
+   "jednotka": "mg/L",
+   "medzizhlukove_rozpetie": 9.0
+  },
+  {
+   "premenná": "chlorides",
+   "popis": "Chloridy",
+   "H": 20.56436639505063,
+   "epsilon2": 0.0123,
+   "p": 5.765943959694598e-06,
+   "jednotka": "g/L",
+   "medzizhlukove_rozpetie": 0.003
+  }
+ ],
+ "profil_medians": {
+  "1": {
+   "fixedAcidity": 7.3,
+   "volatileAcidity": 0.6,
+   "citricAcid": 0.12,
+   "residualSugar": 2.1,
+   "chlorides": 0.078,
+   "freeSulfurDioxide": 15.0,
+   "totalSulfurDioxide": 41.0,
+   "density": 0.996,
+   "pH": 3.38,
+   "sulphates": 0.58,
+   "alcohol": 10.0
+  },
+  "2": {
+   "fixedAcidity": 9.55,
+   "volatileAcidity": 0.39,
+   "citricAcid": 0.45,
+   "residualSugar": 2.3,
+   "chlorides": 0.081,
+   "freeSulfurDioxide": 11.0,
+   "totalSulfurDioxide": 32.0,
+   "density": 0.997,
+   "pH": 3.21,
+   "sulphates": 0.71,
+   "alcohol": 10.5
+  }
+ },
+ "profil_zscores": {
+  "1": {
+   "fixedAcidity": -0.517,
+   "volatileAcidity": 0.426,
+   "citricAcid": -0.631,
+   "residualSugar": -0.112,
+   "chlorides": -0.158,
+   "freeSulfurDioxide": 0.128,
+   "totalSulfurDioxide": 0.11,
+   "density": -0.248,
+   "pH": 0.437,
+   "sulphates": -0.345,
+   "alcohol": -0.136
+  },
+  "2": {
+   "fixedAcidity": 0.759,
+   "volatileAcidity": -0.625,
+   "citricAcid": 0.926,
+   "residualSugar": 0.164,
+   "chlorides": 0.232,
+   "freeSulfurDioxide": -0.188,
+   "totalSulfurDioxide": -0.162,
+   "density": 0.363,
+   "pH": -0.641,
+   "sulphates": 0.506,
+   "alcohol": 0.2
+  }
+ },
+ "stabilita_bootstrap": {
+  "n_bootstrap": 100,
+  "ARI_priemer": 0.9304,
+  "ARI_SD": 0.0462,
+  "ARI_min": 0.8209,
+  "ARI_2_5_percentil": 0.8553
+ },
+ "stabilita_imputacie": {
+  "ARI_medzi_imputaciami_priemer": 0.8122,
+  "ARI_min": 0.7305,
+  "ARI_max": 0.8622,
+  "m": 10
+ },
+ "citlivosti": {
+  "ARI_dedup": 1.0,
+  "n_dedup": 1489,
+  "ARI_winsor": 0.9875,
+  "ARI_alternativne_metody": {
+   "Ward": 0.3017,
+   "GMM tied": 0.6486,
+   "GMM full": 0.0506
+  }
+ },
+ "k_senzitivita": [
+  {
+   "k": 2,
+   "silhouette": 0.194,
+   "davies_bouldin": 1.9874,
+   "ARI_bootstrap": 0.9267,
+   "ARI_min": 0.8525,
+   "cramers_V_kvalita": 0.2856,
+   "p_chi2": 4.351966226250234e-28,
+   "min_podiel_VYSOKÁ_pct": 6.4,
+   "max_podiel_VYSOKÁ_pct": 24.1,
+   "rozpätie_VYSOKÁ_pct": 17.7,
+   "primárne": true
+  },
+  {
+   "k": 3,
+   "silhouette": 0.148,
+   "davies_bouldin": 1.9136,
+   "ARI_bootstrap": 0.8732,
+   "ARI_min": 0.6253,
+   "cramers_V_kvalita": 0.2381,
+   "p_chi2": 1.7343861964692793e-36,
+   "min_podiel_VYSOKÁ_pct": 5.2,
+   "max_podiel_VYSOKÁ_pct": 27.2,
+   "rozpätie_VYSOKÁ_pct": 22.0,
+   "primárne": false
+  },
+  {
+   "k": 4,
+   "silhouette": 0.1618,
+   "davies_bouldin": 1.6798,
+   "ARI_bootstrap": 0.8382,
+   "ARI_min": 0.4548,
+   "cramers_V_kvalita": 0.1913,
+   "p_chi2": 4.247577820580847e-33,
+   "min_podiel_VYSOKÁ_pct": 5.4,
+   "max_podiel_VYSOKÁ_pct": 28.3,
+   "rozpätie_VYSOKÁ_pct": 22.9,
+   "primárne": false
+  }
+ ],
+ "k_hlasy_silne": false,
+ "k_zaver": "hlasy indexov nie sú jednoznačné (silhouette = 2, davies_bouldin = 8, calinski_harabasz = 2, elbow = 5, gap_1se = 1; najväčšie silhouette = 0.194, teda štruktúra dát je slabá); primárne k = 2 berieme ako konzervatívnu voľbu a uvádzame citlivosť na iné k"
+}

@@ -1,0 +1,6 @@
+﻿pozadovaná_velicina,v_dátach,prítomné,rozsah,dôsledok
+"zvyškový cukor (g/L, invertový cukor)",residualSugar (g/L),áno,0.90 – 15.50 g/L,najvyššia hodnota je 3× nižšia ako prah polosladkého vína (45 g/L) – kategórie sladkých a polosladkých vín sa v nich nedajú skúmať
+"celkové kyseliny (g/L, ako kyselina vinná)",fixedAcidity (vinné) + volatileAcidity (octové),čiastočne (aproximácia),8.58 g/L medián,"jabločné a mliečne kyseliny sa nemerajú => celkové kyseliny podhodnotené, podmienka „rozdiel ≤ 2 g/L“ je prísna"
+"glycerol a extrakt (plnosť, vnímaná sladkosť)",,nie,,vnímanú sladkosť nemožno odvodiť iba z cukru
+"senzorické hodnotenie sladkosti, typ/odroda vína",,nie,,oficiálne označenie štýlu nemožno potvrdiť inak než chemickým odhadom – preto prívlastok „profil“
+farebný typ vína (biele × červené),súbor obsahuje iba červené vína,len červené,,interpretácia bielych vín nie je možná – chýbajú údaje

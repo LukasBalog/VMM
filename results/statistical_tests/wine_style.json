@@ -1,0 +1,240 @@
+{
+ "pravny_ramc": "Nariadenie Komisie (EÚ) 2019/33, príloha VII časť D (CELEX 32019R0033); ekvivalent: nariadenie (ES) 607/2009",
+ "dostupne_vina": "len červené vína – biele vína v dátach nie sú, ich interpretácia by bola voľná",
+ "n": 1599,
+ "cukor_rozsah": [
+  0.9,
+  15.5
+ ],
+ "cukor_kvartily": {
+  "p50": 2.2,
+  "p75": 2.6,
+  "p90": 3.7,
+  "p95": 5.5,
+  "p99": 9.19,
+  "p100": 15.5
+ },
+ "pod_prahom_45g_l_pct": 100.0,
+ "eu_rozdelenie": {
+  "suché (dry)": 1496,
+  "polosuché (medium dry)": 103
+ },
+ "eu_rozdelenie_pct": {
+  "suché (dry)": 93.56,
+  "polosuché (medium dry)": 6.44
+ },
+ "citlivost_prevod_kyselin": {
+  "prevod_1_249_primarny": {
+   "suché (dry)": 1496,
+   "polosuché (medium dry)": 103
+  },
+  "prevod_1_0": {
+   "suché (dry)": 1501,
+   "polosuché (medium dry)": 98
+  }
+ },
+ "cukr_kruskal_zhluky": {
+  "H": 33.909,
+  "p": 5.776400939339166e-09
+ },
+ "cukr_spearman_kvalita": {
+  "rho": 0.0382,
+  "p": 0.1272854673443683
+ },
+ "zavery": [
+  "Všetky vína v dátach padajú do pásma suché/polosuché; prah polosladkého vína (45 g/L) nedosahuje ani jedno víno, takže sladkosť v týchto dátach nie je predmetom skúmania.",
+  "Medzi zhlukmi sa cukor takmer nelíši (Kruskal–Wallis p = 0.000) – osou rozdielnosti je alkohol, prchavé kyseliny a sírany.",
+  "Oficiálne označenie štýlu nie je tvrdením projektu: chýbajú glycerol, extrakt a senzorické hodnotenie sladkosti, ktoré sú pri vnímaní sladkosti rozhodujúce.",
+  "Biele vína v dátach nie sú – akákoľvek interpretácia „suché biele víno“ by bola voľná, nie odvodená z dát."
+ ],
+ "interpretacia": [
+  {
+   "zhluk": 1,
+   "n": 951,
+   "chemicky_profil": "viac: ph, prchavé kyseliny | menej: kyselina citrónová, netekavé kyseliny, sírany",
+   "cukor_medián": 2.1,
+   "cukor_max": 13.4,
+   "kyseliny_celkove_medián": 8.02,
+   "alkohol_medián": 10.0,
+   "hustota_medián": 0.996,
+   "eu_podiel_suche_pct": 96.2,
+   "eu_podiel_polosuche_pct": 3.8,
+   "eu_podiel_sladsie_pct": 0.0,
+   "kvalita_distribucia": "Nízka 5 % · Str. nízka 50 % · Str. vysoká 38 % · Vysoká 6 % (medián 5.0)",
+   "možný_štýl": "suchý profil (ľahké)",
+   "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+  },
+  {
+   "zhluk": 2,
+   "n": 648,
+   "chemicky_profil": "viac: kyselina citrónová, netekavé kyseliny, sírany | menej: ph, prchavé kyseliny, voľný so₂",
+   "cukor_medián": 2.3,
+   "cukor_max": 15.5,
+   "kyseliny_celkove_medián": 10.07,
+   "alkohol_medián": 10.5,
+   "hustota_medián": 0.997,
+   "eu_podiel_suche_pct": 89.7,
+   "eu_podiel_polosuche_pct": 10.3,
+   "eu_podiel_sladsie_pct": 0.0,
+   "kvalita_distribucia": "Nízka 2 % · Str. nízka 31 % · Str. vysoká 42 % · Vysoká 24 % (medián 6.0)",
+   "možný_štýl": "suchý profil (stredne telové)",
+   "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+  }
+ ],
+ "interpretacia_k_senzitivita": {
+  "k_3": [
+   {
+    "zhluk": 1,
+    "n": 582,
+    "chemicky_profil": "alkohol 10.4 % obj. · prchavé kyseliny 0.60 g/L · sírany 0.59 g/L",
+    "cukor_medián": 2.0,
+    "cukor_max": 7.8,
+    "kyseliny_celkove_medián": 7.82,
+    "alkohol_medián": 10.4,
+    "hustota_medián": 0.996,
+    "eu_podiel_suche_pct": 97.3,
+    "eu_podiel_polosuche_pct": 2.7,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 6 % · Str. nízka 41 % · Str. vysoká 43 % · Vysoká 10 % (medián 6.0)",
+    "možný_štýl": "suchý profil (stredne telové)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   },
+   {
+    "zhluk": 2,
+    "n": 539,
+    "chemicky_profil": "alkohol 9.7 % obj. · prchavé kyseliny 0.55 g/L · sírany 0.60 g/L",
+    "cukor_medián": 2.3,
+    "cukor_max": 15.5,
+    "kyseliny_celkove_medián": 8.62,
+    "alkohol_medián": 9.7,
+    "hustota_medián": 0.997,
+    "eu_podiel_suche_pct": 92.8,
+    "eu_podiel_polosuche_pct": 7.2,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 3 % · Str. nízka 58 % · Str. vysoká 33 % · Vysoká 5 % (medián 5.0)",
+    "možný_štýl": "suchý profil (ľahké)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   },
+   {
+    "zhluk": 3,
+    "n": 478,
+    "chemicky_profil": "alkohol 10.8 % obj. · prchavé kyseliny 0.38 g/L · sírany 0.71 g/L",
+    "cukor_medián": 2.2,
+    "cukor_max": 15.5,
+    "kyseliny_celkove_medián": 10.47,
+    "alkohol_medián": 10.8,
+    "hustota_medián": 0.997,
+    "eu_podiel_suche_pct": 90.0,
+    "eu_podiel_polosuche_pct": 10.0,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 2 % · Str. nízka 27 % · Str. vysoká 44 % · Vysoká 27 % (medián 6.0)",
+    "možný_štýl": "suchý profil (stredne telové)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   }
+  ],
+  "k_4": [
+   {
+    "zhluk": 1,
+    "n": 550,
+    "chemicky_profil": "alkohol 9.7 % obj. · prchavé kyseliny 0.54 g/L · sírany 0.61 g/L",
+    "cukor_medián": 2.3,
+    "cukor_max": 15.4,
+    "kyseliny_celkove_medián": 8.62,
+    "alkohol_medián": 9.7,
+    "hustota_medián": 0.997,
+    "eu_podiel_suche_pct": 93.3,
+    "eu_podiel_polosuche_pct": 6.7,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 2 % · Str. nízka 57 % · Str. vysoká 34 % · Vysoká 7 % (medián 5.0)",
+    "možný_štýl": "suchý profil (ľahké)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   },
+   {
+    "zhluk": 2,
+    "n": 424,
+    "chemicky_profil": "alkohol 10.8 % obj. · prchavé kyseliny 0.38 g/L · sírany 0.69 g/L",
+    "cukor_medián": 2.2,
+    "cukor_max": 15.5,
+    "kyseliny_celkove_medián": 10.69,
+    "alkohol_medián": 10.8,
+    "hustota_medián": 0.998,
+    "eu_podiel_suche_pct": 89.2,
+    "eu_podiel_polosuche_pct": 10.8,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 2 % · Str. nízka 25 % · Str. vysoká 44 % · Vysoká 28 % (medián 6.0)",
+    "možný_štýl": "suchý profil (stredne telové)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   },
+   {
+    "zhluk": 3,
+    "n": 37,
+    "chemicky_profil": "alkohol 9.4 % obj. · prchavé kyseliny 0.49 g/L · sírany 1.26 g/L",
+    "cukor_medián": 1.9,
+    "cukor_max": 15.5,
+    "kyseliny_celkove_medián": 9.21,
+    "alkohol_medián": 9.4,
+    "hustota_medián": 0.997,
+    "eu_podiel_suche_pct": 89.2,
+    "eu_podiel_polosuche_pct": 10.8,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 5 % · Str. nízka 51 % · Str. vysoká 38 % · Vysoká 5 % (medián 5.0)",
+    "možný_štýl": "suchý profil (ľahké)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   },
+   {
+    "zhluk": 4,
+    "n": 588,
+    "chemicky_profil": "alkohol 10.4 % obj. · prchavé kyseliny 0.61 g/L · sírany 0.59 g/L",
+    "cukor_medián": 2.0,
+    "cukor_max": 7.8,
+    "kyseliny_celkove_medián": 7.83,
+    "alkohol_medián": 10.4,
+    "hustota_medián": 0.996,
+    "eu_podiel_suche_pct": 97.3,
+    "eu_podiel_polosuche_pct": 2.7,
+    "eu_podiel_sladsie_pct": 0.0,
+    "kvalita_distribucia": "Nízka 7 % · Str. nízka 41 % · Str. vysoká 42 % · Vysoká 10 % (medián 6.0)",
+    "možný_štýl": "suchý profil (stredne telové)",
+    "status_tvrdenia": "odvodené od chemických kritérií EÚ – nie oficiálne označenie (chýba glycerol, extrakt a senzorika)"
+   }
+  ]
+ },
+ "kontrola_kriterii": [
+  {
+   "pozadovaná_velicina": "zvyškový cukor (g/L, invertový cukor)",
+   "v_dátach": "residualSugar (g/L)",
+   "prítomné": "áno",
+   "rozsah": "0.90 – 15.50 g/L",
+   "dôsledok": "najvyššia hodnota je 3× nižšia ako prah polosladkého vína (45 g/L) – kategórie sladkých a polosladkých vín sa v nich nedajú skúmať"
+  },
+  {
+   "pozadovaná_velicina": "celkové kyseliny (g/L, ako kyselina vinná)",
+   "v_dátach": "fixedAcidity (vinné) + volatileAcidity (octové)",
+   "prítomné": "čiastočne (aproximácia)",
+   "rozsah": "8.58 g/L medián",
+   "dôsledok": "jabločné a mliečne kyseliny sa nemerajú => celkové kyseliny podhodnotené, podmienka „rozdiel ≤ 2 g/L“ je prísna"
+  },
+  {
+   "pozadovaná_velicina": "glycerol a extrakt (plnosť, vnímaná sladkosť)",
+   "v_dátach": null,
+   "prítomné": "nie",
+   "rozsah": null,
+   "dôsledok": "vnímanú sladkosť nemožno odvodiť iba z cukru"
+  },
+  {
+   "pozadovaná_velicina": "senzorické hodnotenie sladkosti, typ/odroda vína",
+   "v_dátach": null,
+   "prítomné": "nie",
+   "rozsah": null,
+   "dôsledok": "oficiálne označenie štýlu nemožno potvrdiť inak než chemickým odhadom – preto prívlastok „profil“"
+  },
+  {
+   "pozadovaná_velicina": "farebný typ vína (biele × červené)",
+   "v_dátach": "súbor obsahuje iba červené vína",
+   "prítomné": "len červené",
+   "rozsah": null,
+   "dôsledok": "interpretácia bielych vín nie je možná – chýbajú údaje"
+  }
+ ],
+ "cukor_max_g_l": 15.5
+}

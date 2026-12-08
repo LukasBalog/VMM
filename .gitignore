@@ -1,0 +1,40 @@
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- poznámky a dočasné súbory ----------------------------------------------
+.ipynb_checkpoints/
+*.log
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# --- dočasné kontrolné výstupy (nie súčasť výsledkov) ------------------------
+contact_*.png
+diff_*.txt
+out_*.txt
+# renderované snímky (kontrola rozloženia – generuje src/export_formal_pdf.ps1)
+**/_render/
+
+# --- veľké / cudzie súbory sa do repozitára nepatria -------------------------
+*.zip
+*.7z
+*.rar
+*.xlsx
+*.xls
+*.ppt
+*.pptx.bak
+*_backup_*/
+
+# --- tajné údaje (nikdy nechceme, ani omylom) ---------------------------------
+.env
+*.key
+*.pem
+credentials*
+token*
+.github/token*

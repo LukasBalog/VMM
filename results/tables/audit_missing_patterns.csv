@@ -1,0 +1,13 @@
+﻿,n_riadkov,vzory,podiel_%
+00000000000,1067,(úplný riadok),66.73
+00000001000,264,density,16.51
+00000000100,151,pH,9.44
+10000000000,41,fixedAcidity,2.56
+00000001100,37,"density, pH",2.31
+01011011011,21,"volatileAcidity, residualSugar, chlorides, totalSulfurDioxide, density, sulphates, alcohol",1.31
+10000000100,6,"fixedAcidity, pH",0.38
+10000001000,5,"fixedAcidity, density",0.31
+01011011111,3,"volatileAcidity, residualSugar, chlorides, totalSulfurDioxide, density, pH, sulphates, alcohol",0.19
+11011011011,2,"fixedAcidity, volatileAcidity, residualSugar, chlorides, totalSulfurDioxide, density, sulphates, alcohol",0.13
+10000001100,1,"fixedAcidity, density, pH",0.06
+11011011111,1,"fixedAcidity, volatileAcidity, residualSugar, chlorides, totalSulfurDioxide, density, pH, sulphates, alcohol",0.06

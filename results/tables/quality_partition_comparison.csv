@@ -1,0 +1,7 @@
+﻿členenie,k_skupín,min_skupina_n,silhouette,Calinski_Harabasz,multivariacna_eta2,eta2_na_hranicu,nakreslené_hranice,chybajúce_podporené,zbytočné_hranice,čistý_súlad,priemerná_velkost_skupiny
+G4 3-4|5|6|7-8 (navrhované),4,63,0.0004,30.9,0.055,0.01832,3,0,0,True,399
+G3 3-4|5-6|7-8 (pôvodný návrh),3,63,0.0371,30.7,0.037,0.0185,2,1,0,False,533
+G3 3|4-6|7-8,3,10,0.0566,27.7,0.0335,0.01676,2,2,1,False,533
+G2 3-5|6-8 (diametrálne),2,744,0.0452,58.9,0.0356,0.03559,1,2,0,False,799
+G5 3|4|5|6|7-8,5,10,-0.0021,23.6,0.056,0.014,4,0,1,False,319
+G6 3|4|5|6|7|8 (stupne),6,10,-0.0078,19.3,0.057,0.0114,5,0,2,False,266

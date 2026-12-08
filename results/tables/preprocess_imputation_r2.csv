@@ -1,0 +1,12 @@
+﻿premenná,popis,chýbajúcich_buniek,R2_KV5,R2_insample
+residualSugar,Zvyškový cukor,27,0.092,0.106
+sulphates,Sírany,27,0.216,0.232
+chlorides,Chloridy,27,0.251,0.261
+volatileAcidity,Prchavé kyseliny,27,0.417,0.426
+freeSulfurDioxide,Voľný SO₂,0,0.641,0.649
+totalSulfurDioxide,Celkový SO₂,27,0.671,0.679
+citricAcid,Kyselina citrónová,0,0.674,0.679
+alcohol,Alkohol,27,0.686,0.694
+pH,pH,199,0.707,0.717
+density,Hustota,334,0.853,0.858
+fixedAcidity,Netekavé kyseliny,56,0.875,0.878

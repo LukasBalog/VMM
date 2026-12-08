@@ -1,0 +1,24 @@
+﻿premenná,test,U,p_raw,median_s_chyb,median_bez_chyb,chi2,q_BH
+fixedAcidity,Mann–Whitney (riadok s chýb. vs bez),264234.5,0.20301888747197017,8.0,7.9,,1.0
+volatileAcidity,Mann–Whitney (riadok s chýb. vs bez),274028.5,0.5832317670609849,0.53,0.52,,0.8942887094935102
+citricAcid,Mann–Whitney (riadok s chýb. vs bez),286601.5,0.7492894013097346,0.255,0.26,,0.9574253461179943
+residualSugar,Mann–Whitney (riadok s chýb. vs bez),270780.0,0.8710078076059038,2.2,2.2,,1.0
+chlorides,Mann–Whitney (riadok s chýb. vs bez),286536.5,0.041615934039704955,0.08,0.079,,0.9571664829132139
+freeSulfurDioxide,Mann–Whitney (riadok s chýb. vs bez),273037.0,0.21468927592825615,13.0,14.0,,1.0
+totalSulfurDioxide,Mann–Whitney (riadok s chýb. vs bez),266040.5,0.68783121772765,38.0,38.0,,0.9305951769256441
+density,Mann–Whitney (riadok s chýb. vs bez),106261.5,0.8941718361899126,0.9967,0.99674,,1.0
+pH,Mann–Whitney (riadok s chýb. vs bez),172196.0,0.39655922932587173,3.3,3.31,,0.8291692976813682
+sulphates,Mann–Whitney (riadok s chýb. vs bez),276466.0,0.40151640348671713,0.63,0.62,,0.7695731066828745
+alcohol,Mann–Whitney (riadok s chýb. vs bez),274006.5,0.5847649873419092,10.2,10.1,,0.8405996693039944
+quality,Mann–Whitney (riadok s chýb. vs bez),279349.5,0.5787687141479265,6.0,6.0,,0.950834316100165
+fixedAcidity,chi2 chýbanie × kvartil kvality (df=2),,0.5042447332643395,,,1.3693870937876123,0.8921252973138315
+volatileAcidity,chi2 chýbanie × kvartil kvality (df=2),,0.2576291588943996,,,2.7124681933842236,1.0
+citricAcid,chi2 chýbanie × kvartil kvality (df=0),,1.0,,,0.0,1.0
+residualSugar,chi2 chýbanie × kvartil kvality (df=2),,0.2576291588943996,,,2.7124681933842236,0.7406838318213987
+chlorides,chi2 chýbanie × kvartil kvality (df=2),,0.2576291588943996,,,2.7124681933842236,0.8464958077958843
+freeSulfurDioxide,chi2 chýbanie × kvartil kvality (df=0),,1.0,,,0.0,1.0
+totalSulfurDioxide,chi2 chýbanie × kvartil kvality (df=2),,0.2576291588943996,,,2.7124681933842236,0.9875784424285317
+density,chi2 chýbanie × kvartil kvality (df=2),,0.17736805560557709,,,3.459056590376559,1.0
+pH,chi2 chýbanie × kvartil kvality (df=2),,0.928103198172444,,,0.14922469490308687,1.0
+sulphates,chi2 chýbanie × kvartil kvality (df=2),,0.2576291588943996,,,2.7124681933842236,0.6583856282856878
+alcohol,chi2 chýbanie × kvartil kvality (df=2),,0.2576291588943996,,,2.7124681933842236,0.592547065457119

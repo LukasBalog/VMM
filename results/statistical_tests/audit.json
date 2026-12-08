@@ -1,0 +1,179 @@
+{
+ "dataset": "red_wine_quality_Final.csv",
+ "sha256": "c99cf4d2598094a42d6d0808958c4f3ae7c4cffa2801d43bedbe08296f48ce8b",
+ "md5_expected": null,
+ "seed": 42,
+ "n_boot": 2000,
+ "sha256_original": null,
+ "n_rows": 1599,
+ "n_feat": 11,
+ "n_cells": 17589,
+ "missing_cells_nan_token": 552,
+ "sentinel_ph_n": 199,
+ "missing_cells_after_sentinel": 751,
+ "missing_share_%": 4.27,
+ "rows_with_missing": 532,
+ "rows_with_missing_%": 33.27,
+ "rows_complete": 1067,
+ "missing_by_var": {
+  "fixedAcidity": 56,
+  "volatileAcidity": 27,
+  "citricAcid": 0,
+  "residualSugar": 27,
+  "chlorides": 27,
+  "freeSulfurDioxide": 0,
+  "totalSulfurDioxide": 27,
+  "density": 334,
+  "pH": 199,
+  "sulphates": 27,
+  "alcohol": 27
+ },
+ "n_missing_patterns": 12,
+ "ph_raw_mean": 2.7766,
+ "ph_clean_mean": 3.3134,
+ "ph_raw_sd": 1.4316,
+ "ph_clean_sd": 0.1546,
+ "mcar_tests_n": 23,
+ "mcar_tests_sig_at_005": 1,
+ "mcar_tests_sig_q05": 0,
+ "mcar_conclusion": "žiadny test nie je po BH korekcii signifikantný – vzory chýbania sú konzistentné s MCAR, čo však MCAR nedokazuje",
+ "precision_anomalies": [
+  {
+   "premenná": "fixedAcidity",
+   "medán_desatinných": 1,
+   "max_desatinných": 1,
+   "n_0_desatinných": 226,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "volatileAcidity",
+   "medán_desatinných": 2,
+   "max_desatinných": 3,
+   "n_0_desatinných": 30,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "citricAcid",
+   "medán_desatinných": 2,
+   "max_desatinných": 2,
+   "n_0_desatinných": 133,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "residualSugar",
+   "medán_desatinných": 1,
+   "max_desatinných": 2,
+   "n_0_desatinných": 226,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "chlorides",
+   "medán_desatinných": 3,
+   "max_desatinných": 3,
+   "n_0_desatinných": 27,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "freeSulfurDioxide",
+   "medán_desatinných": 0,
+   "max_desatinných": 1,
+   "n_0_desatinných": 1595,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "totalSulfurDioxide",
+   "medán_desatinných": 0,
+   "max_desatinných": 1,
+   "n_0_desatinných": 1597,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "density",
+   "medán_desatinných": 4,
+   "max_desatinných": 5,
+   "n_0_desatinných": 343,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "pH",
+   "medán_desatinných": 2,
+   "max_desatinných": 2,
+   "n_0_desatinných": 203,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "sulphates",
+   "medán_desatinných": 2,
+   "max_desatinných": 2,
+   "n_0_desatinných": 29,
+   "n_podozrivo_dlhy_zapis": 0
+  },
+  {
+   "premenná": "alcohol",
+   "medán_desatinných": 1,
+   "max_desatinných": 14,
+   "n_0_desatinných": 213,
+   "n_podozrivo_dlhy_zapis": 6
+  }
+ ],
+ "logic_violations": {
+  "voľný SO₂ > celkový SO₂": 0,
+  "pH mimo <2,5; 4,5> (po sentineli)": 0,
+  "hustota mimo <0,98; 1,06>": 0,
+  "alkohol mimo <5; 18> %": 0,
+  "záporná hodnota (okrem pH)": 0,
+  "kvalita mimo 0–10": 0,
+  "kvalita mimo pozorovaných 3–8": 0,
+  "cukor > 20 g/L pri červenom víne": 0
+ },
+ "dup_group_sizes": {
+  "2": 108,
+  "3": 7
+ },
+ "dup_rows_involved": 237,
+ "dup_extra_rows": 122,
+ "dup_rows_involved_%": 14.82,
+ "dup_quality_max_abs_diff": 0.0551,
+ "dup_note": "duplicity detegované z kompletných hodnôt = spodný odhad (chýbajúca bunka rozbije zhodu); reálny počet duplíc je vyšší",
+ "mahalanobis_n": 1067,
+ "mahalanobis_out_n": 44,
+ "mahalanobis_max": 82.79,
+ "mahalanobis_crit0999": 31.26,
+ "skew_abs_gt1": [
+  "residualSugar",
+  "chlorides",
+  "sulphates",
+  "totalSulfurDioxide",
+  "fixedAcidity",
+  "freeSulfurDioxide"
+ ],
+ "quality_counts": {
+  "3": 10,
+  "4": 53,
+  "5": 681,
+  "6": 638,
+  "7": 199,
+  "8": 18
+ },
+ "quality_mean": 5.636,
+ "quality_median": 6.0,
+ "quality_sd": 0.8076,
+ "quality_modal_share_%": 42.59,
+ "quality_top2_share_%": 82.49,
+ "quality_missing_levels": [
+  0,
+  1,
+  2,
+  9,
+  10
+ ],
+ "rows_deduplicated": 1477,
+ "quality_counts_dedup": {
+  "3": 10,
+  "4": 53,
+  "5": 623,
+  "6": 586,
+  "7": 188,
+  "8": 17
+ }
+}

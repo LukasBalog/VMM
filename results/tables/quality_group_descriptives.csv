@@ -1,0 +1,45 @@
+﻿premenná,popis,jednotka,skupina,n,priemer,SD,median,CI95_med_lo,CI95_med_hi,Q1,Q3
+fixedAcidity,Netekavé kyseliny,g/L,Nízka (3–4),58,7.8172,1.6382,7.45,7.1,7.95,6.8,8.375
+fixedAcidity,Netekavé kyseliny,g/L,Stredne nízka (5),656,8.17,1.5795,7.8,7.7,7.9,7.1,8.9
+fixedAcidity,Netekavé kyseliny,g/L,Stredne vysoká (6),620,8.339,1.7948,7.9,7.8,8.0,7.0,9.3
+fixedAcidity,Netekavé kyseliny,g/L,Vysoká (7–8),209,8.8665,1.9915,8.7,8.3,9.1,7.4,10.1
+volatileAcidity,Prchavé kyseliny,g/L,Nízka (3–4),61,0.7255,0.2514,0.68,0.61,0.785,0.55,0.885
+volatileAcidity,Prchavé kyseliny,g/L,Stredne nízka (5),667,0.5774,0.1646,0.58,0.57,0.6,0.46,0.67
+volatileAcidity,Prchavé kyseliny,g/L,Stredne vysoká (6),631,0.4982,0.1611,0.5,0.48,0.51,0.38,0.6
+volatileAcidity,Prchavé kyseliny,g/L,Vysoká (7–8),213,0.4063,0.146,0.37,0.35,0.39,0.3,0.49
+citricAcid,Kyselina citrónová,g/L,Nízka (3–4),63,0.1737,0.2074,0.08,0.04,0.19,0.02,0.27
+citricAcid,Kyselina citrónová,g/L,Stredne nízka (5),681,0.2437,0.18,0.23,0.21,0.24,0.09,0.36
+citricAcid,Kyselina citrónová,g/L,Stredne vysoká (6),638,0.2738,0.1951,0.26,0.24,0.29,0.09,0.43
+citricAcid,Kyselina citrónová,g/L,Vysoká (7–8),217,0.3765,0.1944,0.4,0.38,0.43,0.3,0.49
+residualSugar,Zvyškový cukor,g/L,Nízka (3–4),61,2.6648,1.7369,2.1,2.0,2.2,1.9,2.8
+residualSugar,Zvyškový cukor,g/L,Stredne nízka (5),667,2.537,1.3704,2.2,2.1,2.2,1.9,2.6
+residualSugar,Zvyškový cukor,g/L,Stredne vysoká (6),631,2.4781,1.4475,2.2,2.1,2.2,1.9,2.5
+residualSugar,Zvyškový cukor,g/L,Vysoká (7–8),213,2.7131,1.3718,2.3,2.2,2.4,2.0,2.7
+chlorides,Chloridy,g/L,Nízka (3–4),61,0.096,0.0763,0.08,0.073,0.084,0.068,0.096
+chlorides,Chloridy,g/L,Stredne nízka (5),667,0.0926,0.0527,0.081,0.08,0.083,0.074,0.094
+chlorides,Chloridy,g/L,Stredne vysoká (6),631,0.0845,0.0375,0.078,0.077,0.079,0.0685,0.088
+chlorides,Chloridy,g/L,Vysoká (7–8),213,0.076,0.0286,0.073,0.07,0.074,0.062,0.085
+freeSulfurDioxide,Voľný SO₂,mg/L,Nízka (3–4),63,12.0635,9.0765,9.0,6.0,12.0,5.0,15.5
+freeSulfurDioxide,Voľný SO₂,mg/L,Stredne nízka (5),681,16.9838,10.9554,15.0,13.975,15.0,9.0,23.0
+freeSulfurDioxide,Voľný SO₂,mg/L,Stredne vysoká (6),638,15.7116,9.9409,14.0,13.0,15.0,8.0,21.0
+freeSulfurDioxide,Voľný SO₂,mg/L,Vysoká (7–8),217,13.9816,10.2346,11.0,10.0,12.0,6.0,18.0
+totalSulfurDioxide,Celkový SO₂,mg/L,Nízka (3–4),61,34.6721,26.7991,24.0,16.0,36.0,13.0,48.0
+totalSulfurDioxide,Celkový SO₂,mg/L,Stredne nízka (5),667,56.5112,37.0149,47.0,42.0,52.0,26.0,84.0
+totalSulfurDioxide,Celkový SO₂,mg/L,Stredne vysoká (6),631,40.7544,24.6355,35.0,33.0,38.0,22.5,54.0
+totalSulfurDioxide,Celkový SO₂,mg/L,Vysoká (7–8),213,35.1408,32.8106,27.0,24.0,29.0,17.0,43.0
+density,Hustota,g/cm³,Nízka (3–4),44,0.9966,0.0016,0.9965,0.9959,0.997,0.9956,0.9974
+density,Hustota,g/cm³,Stredne nízka (5),544,0.9971,0.0016,0.997,0.9968,0.9971,0.9962,0.9979
+density,Hustota,g/cm³,Stredne vysoká (6),506,0.9966,0.002,0.9965,0.9963,0.9968,0.9954,0.9979
+density,Hustota,g/cm³,Vysoká (7–8),171,0.996,0.0021,0.9957,0.9953,0.9963,0.9946,0.9973
+pH,pH,–,Nízka (3–4),57,3.4,0.1589,3.38,3.33,3.41,3.3,3.5
+pH,pH,–,Stredne nízka (5),594,3.3061,0.1489,3.3,3.29,3.32,3.2,3.39
+pH,pH,–,Stredne vysoká (6),557,3.3196,0.157,3.32,3.31,3.34,3.21,3.41
+pH,pH,–,Vysoká (7–8),192,3.2923,0.1554,3.275,3.26,3.31,3.1975,3.38
+sulphates,Sírany,g/L,Nízka (3–4),61,0.5959,0.227,0.56,0.54,0.57,0.5,0.6
+sulphates,Sírany,g/L,Stredne nízka (5),667,0.6207,0.1712,0.58,0.57,0.59,0.525,0.66
+sulphates,Sírany,g/L,Stredne vysoká (6),631,0.6755,0.1585,0.64,0.63,0.65,0.58,0.75
+sulphates,Sírany,g/L,Vysoká (7–8),213,0.7436,0.135,0.74,0.72,0.76,0.65,0.82
+alcohol,Alkohol,% obj.,Nízka (3–4),61,10.2459,0.9161,10.0,9.8,10.5,9.6,11.0
+alcohol,Alkohol,% obj.,Stredne nízka (5),667,9.8979,0.7341,9.7,9.6,9.7,9.4,10.2
+alcohol,Alkohol,% obj.,Stredne vysoká (6),631,10.6306,1.0445,10.5,10.4,10.7,9.8,11.3
+alcohol,Alkohol,% obj.,Vysoká (7–8),213,11.5245,1.002,11.6,11.3,11.7,10.8,12.3

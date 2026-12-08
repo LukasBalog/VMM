@@ -1,0 +1,21 @@
+# VMM – analýza kvality červeného vína
+# Verzie sú presne tie, na ktorých bežila finálna analýza (Python 3.10.9).
+# Inštalácia:  pip install -r requirements.txt
+# Spustenie:   python src/run_all.py
+
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+statsmodels==0.15.0
+matplotlib==3.10.8
+shap==0.49.1
+joblib==1.5.3
+
+# voliteľné – len pre export prezentácií a QR kódy (fáza 6/7 nepotrebné pre výpočty)
+python-pptx==1.0.2
+pillow==12.1.0
+qrcode==8.2
+
+# poznámka: scipy 1.15.3 v tomto prostredí neobsahuje scipy.stats.kendallw
+# (chýba v inštalácii), preto s04 počítá Kendallovo W ručne s korekciou na zhody.
